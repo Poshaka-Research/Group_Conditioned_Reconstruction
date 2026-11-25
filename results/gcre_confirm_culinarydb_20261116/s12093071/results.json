@@ -1,0 +1,112 @@
+{
+  "seed": 12093071,
+  "confirmatory": true,
+  "groups": [
+    "British Isles",
+    "Canada",
+    "Caribbean",
+    "China",
+    "France",
+    "Greece",
+    "Indian Subcontinent",
+    "Italy",
+    "Mexico",
+    "Middle East",
+    "South East Asia",
+    "Spain",
+    "Thailand",
+    "USA"
+  ],
+  "vocabulary": 563,
+  "split_sizes": [
+    18330,
+    6143,
+    6252
+  ],
+  "selected": {
+    "edlae": [
+      50,
+      0.5
+    ],
+    "ease_lambda": 150,
+    "fusion_ctrl": [
+      0.25,
+      0.75
+    ],
+    "fusion_new": [
+      0.5,
+      0.5
+    ]
+  },
+  "macro": {
+    "L_ctrl": 0.5494969833467965,
+    "L_new": 0.5613559089957448,
+    "F_ctrl": 0.5679436389951701,
+    "F_new": 0.5737684781062208,
+    "SET": 0.5614993944953961,
+    "SET_blind": 0.5373041959120348,
+    "L_blind": 0.4986240718369851
+  },
+  "contrasts": {
+    "K1_Fnew_minus_Fctrl": {
+      "delta": 0.0058248391110506115,
+      "ci99": [
+        0.0026033928065226754,
+        0.009088034763680518
+      ],
+      "draws": 10000,
+      "p_two_sided": 0.0,
+      "holm_p": 0,
+      "holm_reject_at_0.01": true
+    },
+    "K2_Lnew_minus_Lctrl": {
+      "delta": 0.01185892564894821,
+      "ci99": [
+        0.008656661902839598,
+        0.015054892668379321
+      ],
+      "draws": 10000,
+      "p_two_sided": 0.0,
+      "holm_p": 0,
+      "holm_reject_at_0.01": true
+    },
+    "set_cond_minus_blind": {
+      "delta": 0.024195198583361395,
+      "ci99": [
+        0.01826942340590663,
+        0.030343353120443044
+      ],
+      "draws": 2000
+    },
+    "linear_cond_minus_blind": {
+      "delta": 0.05087291150981162,
+      "ci99": [
+        0.04455111065818227,
+        0.057834187985449446
+      ],
+      "draws": 2000
+    }
+  },
+  "K1_by_cuisine": {
+    "British Isles": 0.0007916767125326936,
+    "Canada": 0.0003642643982621957,
+    "Caribbean": 0.015883498777032493,
+    "China": 0.013250850891903691,
+    "France": 0.0025374012002435456,
+    "Greece": 0.011561997485405016,
+    "Indian Subcontinent": 0.005049091085063172,
+    "Italy": 0.0013300721143201322,
+    "Mexico": 0.0021056673538068374,
+    "Middle East": 0.004173269662179696,
+    "South East Asia": 0.00899386923116455,
+    "Spain": 0.0030155740834533692,
+    "Thailand": 0.01138138259466492,
+    "USA": 0.0011091319646762353
+  },
+  "gate": {
+    "point_gain_ge_0_003": true,
+    "holm_reject": true,
+    "worst_cuisine_ge_minus_0_005": true,
+    "passed": true
+  }
+}

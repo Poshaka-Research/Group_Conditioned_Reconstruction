@@ -1,0 +1,2305 @@
+{
+  "status": "complete",
+  "included_classes": [
+    "asafoetida",
+    "coconut",
+    "egg",
+    "fenugreek",
+    "milk",
+    "mustard",
+    "shellfish",
+    "tamarind"
+  ],
+  "diet_included": false,
+  "seeds": [
+    12093021,
+    12093022,
+    12093023,
+    12093024,
+    12093025
+  ],
+  "per_seed": [
+    {
+      "seed": 12093021,
+      "test_recipes": 4154,
+      "rates": {
+        "asafoetida": {
+          "popularity": {
+            "rate": 1.0,
+            "mean_count": 1.0
+          },
+          "blind_reranker": {
+            "rate": 0.49415744157441577,
+            "mean_count": 0.5046125461254612
+          },
+          "conditioned_constant": {
+            "rate": 0.4317343173431734,
+            "mean_count": 0.4397293972939729
+          },
+          "conditioned_reranker": {
+            "rate": 0.4145141451414514,
+            "mean_count": 0.42558425584255843
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.07964329643296433,
+            "ci99": [
+              -0.09819780323538546,
+              -0.062499807692307695
+            ]
+          },
+          "population": 3252,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.21967455621301776,
+            "Tamil": 0.6073170731707317,
+            "Bengali": 0.23579545454545456,
+            "Andhra": 0.5941422594142259,
+            "Gujarati": 0.7844311377245509,
+            "Maharashtrian": 0.6956521739130435,
+            "Punjabi": 0.628140703517588,
+            "Goan": 0.4025974025974026,
+            "Karnataka": 0.6771653543307087,
+            "Rajasthani": 0.6617647058823529
+          },
+          "per_cuisine_population": {
+            "Kerala": 1352,
+            "Tamil": 410,
+            "Bengali": 352,
+            "Andhra": 239,
+            "Gujarati": 167,
+            "Maharashtrian": 184,
+            "Punjabi": 199,
+            "Goan": 154,
+            "Karnataka": 127,
+            "Rajasthani": 68
+          }
+        },
+        "coconut": {
+          "popularity": {
+            "rate": 1.0,
+            "mean_count": 1.7392815758980302
+          },
+          "blind_reranker": {
+            "rate": 0.805716492854384,
+            "mean_count": 1.04480494399382
+          },
+          "conditioned_constant": {
+            "rate": 0.7168791039011201,
+            "mean_count": 0.8551564310544612
+          },
+          "conditioned_reranker": {
+            "rate": 0.7010428736964078,
+            "mean_count": 0.8516801853997682
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.10467361915797606,
+            "ci99": [
+              -0.12825462002447344,
+              -0.08123613323472526
+            ]
+          },
+          "population": 2589,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.9143302180685359,
+            "Tamil": 0.9375,
+            "Bengali": 0.7329192546583851,
+            "Andhra": 0.8577586206896551,
+            "Gujarati": 0.4068965517241379,
+            "Maharashtrian": 0.925531914893617,
+            "Punjabi": 0.0076045627376425855,
+            "Goan": 0.8181818181818182,
+            "Karnataka": 1.0,
+            "Rajasthani": 0.00847457627118644
+          },
+          "per_cuisine_population": {
+            "Kerala": 642,
+            "Tamil": 384,
+            "Bengali": 322,
+            "Andhra": 232,
+            "Gujarati": 290,
+            "Maharashtrian": 188,
+            "Punjabi": 263,
+            "Goan": 66,
+            "Karnataka": 84,
+            "Rajasthani": 118
+          }
+        },
+        "egg": {
+          "popularity": {
+            "rate": 0.0,
+            "mean_count": 0.0
+          },
+          "blind_reranker": {
+            "rate": 0.20768833849329205,
+            "mean_count": 0.2084623323013416
+          },
+          "conditioned_constant": {
+            "rate": 0.21413828689370484,
+            "mean_count": 0.21929824561403508
+          },
+          "conditioned_reranker": {
+            "rate": 0.20562435500515996,
+            "mean_count": 0.21130030959752322
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.0020639834881320948,
+            "ci99": [
+              -0.01797682982379482,
+              0.01182069156881583
+            ]
+          },
+          "population": 3876,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.48701809598741147,
+            "Tamil": 0.125,
+            "Bengali": 0.1168091168091168,
+            "Andhra": 0.06333333333333334,
+            "Gujarati": 0.0,
+            "Maharashtrian": 0.0,
+            "Punjabi": 0.011627906976744186,
+            "Goan": 0.25153374233128833,
+            "Karnataka": 0.005076142131979695,
+            "Rajasthani": 0.0
+          },
+          "per_cuisine_population": {
+            "Kerala": 1271,
+            "Tamil": 584,
+            "Bengali": 351,
+            "Andhra": 300,
+            "Gujarati": 340,
+            "Maharashtrian": 287,
+            "Punjabi": 258,
+            "Goan": 163,
+            "Karnataka": 197,
+            "Rajasthani": 125
+          }
+        },
+        "fenugreek": {
+          "popularity": {
+            "rate": 0.9396887159533074,
+            "mean_count": 0.9396887159533074
+          },
+          "blind_reranker": {
+            "rate": 0.4802668148971651,
+            "mean_count": 0.4802668148971651
+          },
+          "conditioned_constant": {
+            "rate": 0.44163424124513617,
+            "mean_count": 0.44163424124513617
+          },
+          "conditioned_reranker": {
+            "rate": 0.4207893274041134,
+            "mean_count": 0.4207893274041134
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.05947748749305169,
+            "ci99": [
+              -0.07683819760666102,
+              -0.04110713412271667
+            ]
+          },
+          "population": 3598,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.40199081163859113,
+            "Tamil": 0.3516068052930057,
+            "Bengali": 0.06956521739130435,
+            "Andhra": 0.6060606060606061,
+            "Gujarati": 0.736,
+            "Maharashtrian": 0.21323529411764705,
+            "Punjabi": 0.7920792079207921,
+            "Goan": 0.21084337349397592,
+            "Karnataka": 0.7215189873417721,
+            "Rajasthani": 0.6415094339622641
+          },
+          "per_cuisine_population": {
+            "Kerala": 1306,
+            "Tamil": 529,
+            "Bengali": 345,
+            "Andhra": 264,
+            "Gujarati": 250,
+            "Maharashtrian": 272,
+            "Punjabi": 202,
+            "Goan": 166,
+            "Karnataka": 158,
+            "Rajasthani": 106
+          }
+        },
+        "milk": {
+          "popularity": {
+            "rate": 1.0,
+            "mean_count": 1.0260223048327137
+          },
+          "blind_reranker": {
+            "rate": 0.5716646014043784,
+            "mean_count": 0.8719537381247419
+          },
+          "conditioned_constant": {
+            "rate": 0.5927302767451467,
+            "mean_count": 0.9219330855018587
+          },
+          "conditioned_reranker": {
+            "rate": 0.5567947129285419,
+            "mean_count": 0.8864105741429161
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.01486988847583643,
+            "ci99": [
+              -0.04090298750101605,
+              0.009599046471447367
+            ]
+          },
+          "population": 2421,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.5316718587746625,
+            "Tamil": 0.40609137055837563,
+            "Bengali": 0.6979166666666666,
+            "Andhra": 0.4485981308411215,
+            "Gujarati": 0.94,
+            "Maharashtrian": 0.5919540229885057,
+            "Punjabi": 0.9552238805970149,
+            "Goan": 0.24193548387096775,
+            "Karnataka": 0.6464646464646465,
+            "Rajasthani": 1.0
+          },
+          "per_cuisine_population": {
+            "Kerala": 963,
+            "Tamil": 394,
+            "Bengali": 192,
+            "Andhra": 214,
+            "Gujarati": 150,
+            "Maharashtrian": 174,
+            "Punjabi": 67,
+            "Goan": 124,
+            "Karnataka": 99,
+            "Rajasthani": 44
+          }
+        },
+        "mustard": {
+          "popularity": {
+            "rate": 1.0,
+            "mean_count": 1.0
+          },
+          "blind_reranker": {
+            "rate": 0.5406891495601173,
+            "mean_count": 0.625733137829912
+          },
+          "conditioned_constant": {
+            "rate": 0.5626832844574781,
+            "mean_count": 0.5887096774193549
+          },
+          "conditioned_reranker": {
+            "rate": 0.5381231671554252,
+            "mean_count": 0.5601173020527859
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.002565982404692082,
+            "ci99": [
+              -0.018613719705884716,
+              0.013538810871094428
+            ]
+          },
+          "population": 2728,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.5140913508260447,
+            "Tamil": 0.6384180790960452,
+            "Bengali": 0.5989010989010989,
+            "Andhra": 0.651685393258427,
+            "Gujarati": 0.6884422110552764,
+            "Maharashtrian": 0.5333333333333333,
+            "Punjabi": 0.18333333333333332,
+            "Goan": 0.5314685314685315,
+            "Karnataka": 0.6576576576576577,
+            "Rajasthani": 0.5567010309278351
+          },
+          "per_cuisine_population": {
+            "Kerala": 1029,
+            "Tamil": 354,
+            "Bengali": 182,
+            "Andhra": 178,
+            "Gujarati": 199,
+            "Maharashtrian": 195,
+            "Punjabi": 240,
+            "Goan": 143,
+            "Karnataka": 111,
+            "Rajasthani": 97
+          }
+        },
+        "shellfish": {
+          "popularity": {
+            "rate": 0.0,
+            "mean_count": 0.0
+          },
+          "blind_reranker": {
+            "rate": 0.027591349739000747,
+            "mean_count": 0.027591349739000747
+          },
+          "conditioned_constant": {
+            "rate": 0.053691275167785234,
+            "mean_count": 0.05393984588615461
+          },
+          "conditioned_reranker": {
+            "rate": 0.052448421575938355,
+            "mean_count": 0.053194133731046485
+          },
+          "conditioned_minus_blind": {
+            "delta": 0.024857071836937607,
+            "ci99": [
+              0.01672468272082923,
+              0.033948831249012865
+            ]
+          },
+          "population": 4023,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.10487982520029134,
+            "Tamil": 0.0,
+            "Bengali": 0.038461538461538464,
+            "Andhra": 0.012618296529968454,
+            "Gujarati": 0.0,
+            "Maharashtrian": 0.0,
+            "Punjabi": 0.0,
+            "Goan": 0.3202614379084967,
+            "Karnataka": 0.0,
+            "Rajasthani": 0.0
+          },
+          "per_cuisine_population": {
+            "Kerala": 1373,
+            "Tamil": 604,
+            "Bengali": 364,
+            "Andhra": 317,
+            "Gujarati": 340,
+            "Maharashtrian": 286,
+            "Punjabi": 266,
+            "Goan": 153,
+            "Karnataka": 195,
+            "Rajasthani": 125
+          }
+        },
+        "tamarind": {
+          "popularity": {
+            "rate": 0.08310774228478614,
+            "mean_count": 0.08310774228478614
+          },
+          "blind_reranker": {
+            "rate": 0.30671358960476447,
+            "mean_count": 0.30671358960476447
+          },
+          "conditioned_constant": {
+            "rate": 0.26800216567406604,
+            "mean_count": 0.26800216567406604
+          },
+          "conditioned_reranker": {
+            "rate": 0.27314564158094207,
+            "mean_count": 0.27314564158094207
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.033567948023822416,
+            "ci99": [
+              -0.04928372544310569,
+              -0.016411062137920027
+            ]
+          },
+          "population": 3694,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.2886056971514243,
+            "Tamil": 0.4959677419354839,
+            "Bengali": 0.002717391304347826,
+            "Andhra": 0.6489795918367347,
+            "Gujarati": 0.037383177570093455,
+            "Maharashtrian": 0.16417910447761194,
+            "Punjabi": 0.0,
+            "Goan": 0.6422764227642277,
+            "Karnataka": 0.538961038961039,
+            "Rajasthani": 0.0
+          },
+          "per_cuisine_population": {
+            "Kerala": 1334,
+            "Tamil": 496,
+            "Bengali": 368,
+            "Andhra": 245,
+            "Gujarati": 321,
+            "Maharashtrian": 268,
+            "Punjabi": 261,
+            "Goan": 123,
+            "Karnataka": 154,
+            "Rajasthani": 124
+          }
+        }
+      },
+      "replay": "saved NDCG@20 arrays reproduced for both arms"
+    },
+    {
+      "seed": 12093022,
+      "test_recipes": 4369,
+      "rates": {
+        "asafoetida": {
+          "popularity": {
+            "rate": 1.0,
+            "mean_count": 1.0
+          },
+          "blind_reranker": {
+            "rate": 0.48665480427046265,
+            "mean_count": 0.49555160142348753
+          },
+          "conditioned_constant": {
+            "rate": 0.41162514827995256,
+            "mean_count": 0.42170818505338076
+          },
+          "conditioned_reranker": {
+            "rate": 0.3917556346381969,
+            "mean_count": 0.4033214709371293
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.09489916963226572,
+            "ci99": [
+              -0.11336073859744665,
+              -0.07733039970214624
+            ]
+          },
+          "population": 3372,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.2292432035268185,
+            "Tamil": 0.5550122249388753,
+            "Bengali": 0.25255102040816324,
+            "Andhra": 0.548,
+            "Gujarati": 0.6549707602339181,
+            "Maharashtrian": 0.628140703517588,
+            "Punjabi": 0.5954545454545455,
+            "Goan": 0.3231707317073171,
+            "Karnataka": 0.5923076923076923,
+            "Rajasthani": 0.631578947368421
+          },
+          "per_cuisine_population": {
+            "Kerala": 1361,
+            "Tamil": 409,
+            "Bengali": 392,
+            "Andhra": 250,
+            "Gujarati": 171,
+            "Maharashtrian": 199,
+            "Punjabi": 220,
+            "Goan": 164,
+            "Karnataka": 130,
+            "Rajasthani": 76
+          }
+        },
+        "coconut": {
+          "popularity": {
+            "rate": 1.0,
+            "mean_count": 1.740794223826715
+          },
+          "blind_reranker": {
+            "rate": 0.8209386281588448,
+            "mean_count": 1.0888086642599277
+          },
+          "conditioned_constant": {
+            "rate": 0.688086642599278,
+            "mean_count": 0.827797833935018
+          },
+          "conditioned_reranker": {
+            "rate": 0.6617328519855595,
+            "mean_count": 0.8068592057761733
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.15920577617328519,
+            "ci99": [
+              -0.18359964067909054,
+              -0.136525442247874
+            ]
+          },
+          "population": 2770,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.8964992389649924,
+            "Tamil": 0.8673740053050398,
+            "Bengali": 0.6536312849162011,
+            "Andhra": 0.7692307692307693,
+            "Gujarati": 0.47896440129449835,
+            "Maharashtrian": 0.7853658536585366,
+            "Punjabi": 0.020477815699658702,
+            "Goan": 0.8055555555555556,
+            "Karnataka": 0.9647058823529412,
+            "Rajasthani": 0.06870229007633588
+          },
+          "per_cuisine_population": {
+            "Kerala": 657,
+            "Tamil": 377,
+            "Bengali": 358,
+            "Andhra": 247,
+            "Gujarati": 309,
+            "Maharashtrian": 205,
+            "Punjabi": 293,
+            "Goan": 108,
+            "Karnataka": 85,
+            "Rajasthani": 131
+          }
+        },
+        "egg": {
+          "popularity": {
+            "rate": 0.00024242424242424242,
+            "mean_count": 0.00024242424242424242
+          },
+          "blind_reranker": {
+            "rate": 0.22254545454545455,
+            "mean_count": 0.2256969696969697
+          },
+          "conditioned_constant": {
+            "rate": 0.22763636363636364,
+            "mean_count": 0.23175757575757575
+          },
+          "conditioned_reranker": {
+            "rate": 0.21818181818181817,
+            "mean_count": 0.22206060606060607
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.004363636363636364,
+            "ci99": [
+              -0.019859619004883904,
+              0.010604182104605377
+            ]
+          },
+          "population": 4125,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.4798172124904798,
+            "Tamil": 0.18536585365853658,
+            "Bengali": 0.175,
+            "Andhra": 0.057692307692307696,
+            "Gujarati": 0.0,
+            "Maharashtrian": 0.018575851393188854,
+            "Punjabi": 0.020066889632107024,
+            "Goan": 0.3235294117647059,
+            "Karnataka": 0.004830917874396135,
+            "Rajasthani": 0.0
+          },
+          "per_cuisine_population": {
+            "Kerala": 1313,
+            "Tamil": 615,
+            "Bengali": 400,
+            "Andhra": 312,
+            "Gujarati": 346,
+            "Maharashtrian": 323,
+            "Punjabi": 299,
+            "Goan": 170,
+            "Karnataka": 207,
+            "Rajasthani": 140
+          }
+        },
+        "fenugreek": {
+          "popularity": {
+            "rate": 0.9426207632772885,
+            "mean_count": 0.9426207632772885
+          },
+          "blind_reranker": {
+            "rate": 0.42834267413931143,
+            "mean_count": 0.42834267413931143
+          },
+          "conditioned_constant": {
+            "rate": 0.39658393381371765,
+            "mean_count": 0.39658393381371765
+          },
+          "conditioned_reranker": {
+            "rate": 0.3720309580998132,
+            "mean_count": 0.3720309580998132
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.056311716039498264,
+            "ci99": [
+              -0.07218681957946596,
+              -0.03915164741071486
+            ]
+          },
+          "population": 3747,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.3704819277108434,
+            "Tamil": 0.3575418994413408,
+            "Bengali": 0.060209424083769635,
+            "Andhra": 0.48028673835125446,
+            "Gujarati": 0.6062992125984252,
+            "Maharashtrian": 0.18604651162790697,
+            "Punjabi": 0.7454545454545455,
+            "Goan": 0.2,
+            "Karnataka": 0.46405228758169936,
+            "Rajasthani": 0.6186440677966102
+          },
+          "per_cuisine_population": {
+            "Kerala": 1328,
+            "Tamil": 537,
+            "Bengali": 382,
+            "Andhra": 279,
+            "Gujarati": 254,
+            "Maharashtrian": 301,
+            "Punjabi": 220,
+            "Goan": 175,
+            "Karnataka": 153,
+            "Rajasthani": 118
+          }
+        },
+        "milk": {
+          "popularity": {
+            "rate": 1.0,
+            "mean_count": 1.0868884540117416
+          },
+          "blind_reranker": {
+            "rate": 0.5561643835616439,
+            "mean_count": 0.82426614481409
+          },
+          "conditioned_constant": {
+            "rate": 0.5984344422700587,
+            "mean_count": 0.9542074363992172
+          },
+          "conditioned_reranker": {
+            "rate": 0.5812133072407045,
+            "mean_count": 0.9358121330724071
+          },
+          "conditioned_minus_blind": {
+            "delta": 0.025048923679060666,
+            "ci99": [
+              0.0035362284499615817,
+              0.04905111894620126
+            ]
+          },
+          "population": 2555,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.5396984924623116,
+            "Tamil": 0.5662100456621004,
+            "Bengali": 0.6715686274509803,
+            "Andhra": 0.4666666666666667,
+            "Gujarati": 0.8723404255319149,
+            "Maharashtrian": 0.5555555555555556,
+            "Punjabi": 0.9791666666666666,
+            "Goan": 0.2642857142857143,
+            "Karnataka": 0.6379310344827587,
+            "Rajasthani": 0.9545454545454546
+          },
+          "per_cuisine_population": {
+            "Kerala": 995,
+            "Tamil": 438,
+            "Bengali": 204,
+            "Andhra": 210,
+            "Gujarati": 141,
+            "Maharashtrian": 171,
+            "Punjabi": 96,
+            "Goan": 140,
+            "Karnataka": 116,
+            "Rajasthani": 44
+          }
+        },
+        "mustard": {
+          "popularity": {
+            "rate": 1.0,
+            "mean_count": 1.0
+          },
+          "blind_reranker": {
+            "rate": 0.5653537818055071,
+            "mean_count": 0.645869640989892
+          },
+          "conditioned_constant": {
+            "rate": 0.5221331474381318,
+            "mean_count": 0.5454862321366329
+          },
+          "conditioned_reranker": {
+            "rate": 0.5001742767514814,
+            "mean_count": 0.5217845939351691
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.0651795050540258,
+            "ci99": [
+              -0.08234063646481718,
+              -0.048458064940634385
+            ]
+          },
+          "population": 2869,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.5087719298245614,
+            "Tamil": 0.5714285714285714,
+            "Bengali": 0.45454545454545453,
+            "Andhra": 0.5842696629213483,
+            "Gujarati": 0.5483870967741935,
+            "Maharashtrian": 0.4642857142857143,
+            "Punjabi": 0.34285714285714286,
+            "Goan": 0.4407894736842105,
+            "Karnataka": 0.5609756097560976,
+            "Rajasthani": 0.5384615384615384
+          },
+          "per_cuisine_population": {
+            "Kerala": 1026,
+            "Tamil": 343,
+            "Bengali": 209,
+            "Andhra": 178,
+            "Gujarati": 217,
+            "Maharashtrian": 224,
+            "Punjabi": 280,
+            "Goan": 152,
+            "Karnataka": 123,
+            "Rajasthani": 117
+          }
+        },
+        "shellfish": {
+          "popularity": {
+            "rate": 0.0,
+            "mean_count": 0.0
+          },
+          "blind_reranker": {
+            "rate": 0.04695281005454114,
+            "mean_count": 0.04695281005454114
+          },
+          "conditioned_constant": {
+            "rate": 0.059520986483281954,
+            "mean_count": 0.05975812188759782
+          },
+          "conditioned_reranker": {
+            "rate": 0.06687218401707375,
+            "mean_count": 0.0685321318472848
+          },
+          "conditioned_minus_blind": {
+            "delta": 0.019919373962532606,
+            "ci99": [
+              0.010223308597965273,
+              0.02883358256853634
+            ]
+          },
+          "population": 4217,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.14963503649635038,
+            "Tamil": 0.0,
+            "Bengali": 0.046798029556650245,
+            "Andhra": 0.01238390092879257,
+            "Gujarati": 0.0,
+            "Maharashtrian": 0.0,
+            "Punjabi": 0.0,
+            "Goan": 0.33540372670807456,
+            "Karnataka": 0.0,
+            "Rajasthani": 0.0
+          },
+          "per_cuisine_population": {
+            "Kerala": 1370,
+            "Tamil": 632,
+            "Bengali": 406,
+            "Andhra": 323,
+            "Gujarati": 345,
+            "Maharashtrian": 327,
+            "Punjabi": 303,
+            "Goan": 161,
+            "Karnataka": 210,
+            "Rajasthani": 140
+          }
+        },
+        "tamarind": {
+          "popularity": {
+            "rate": 0.029381443298969072,
+            "mean_count": 0.029381443298969072
+          },
+          "blind_reranker": {
+            "rate": 0.30051546391752576,
+            "mean_count": 0.30051546391752576
+          },
+          "conditioned_constant": {
+            "rate": 0.261340206185567,
+            "mean_count": 0.261340206185567
+          },
+          "conditioned_reranker": {
+            "rate": 0.25,
+            "mean_count": 0.25
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.050515463917525774,
+            "ci99": [
+              -0.06486226591094772,
+              -0.03456035880826382
+            ]
+          },
+          "population": 3880,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.2822040208488459,
+            "Tamil": 0.4453125,
+            "Bengali": 0.007228915662650603,
+            "Andhra": 0.5951417004048583,
+            "Gujarati": 0.05934718100890208,
+            "Maharashtrian": 0.16666666666666666,
+            "Punjabi": 0.0,
+            "Goan": 0.5692307692307692,
+            "Karnataka": 0.4161490683229814,
+            "Rajasthani": 0.014492753623188406
+          },
+          "per_cuisine_population": {
+            "Kerala": 1343,
+            "Tamil": 512,
+            "Bengali": 415,
+            "Andhra": 247,
+            "Gujarati": 337,
+            "Maharashtrian": 300,
+            "Punjabi": 297,
+            "Goan": 130,
+            "Karnataka": 161,
+            "Rajasthani": 138
+          }
+        }
+      },
+      "replay": "saved NDCG@20 arrays reproduced for both arms"
+    },
+    {
+      "seed": 12093023,
+      "test_recipes": 4281,
+      "rates": {
+        "asafoetida": {
+          "popularity": {
+            "rate": 1.0,
+            "mean_count": 1.0
+          },
+          "blind_reranker": {
+            "rate": 0.5048280024140012,
+            "mean_count": 0.5141822570911285
+          },
+          "conditioned_constant": {
+            "rate": 0.4420639710319855,
+            "mean_count": 0.4493059746529873
+          },
+          "conditioned_reranker": {
+            "rate": 0.4351237175618588,
+            "mean_count": 0.44538322269161135
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.06970428485214243,
+            "ci99": [
+              -0.08741641234572296,
+              -0.0523618408910523
+            ]
+          },
+          "population": 3314,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.2425595238095238,
+            "Tamil": 0.6447368421052632,
+            "Bengali": 0.2216624685138539,
+            "Andhra": 0.6666666666666666,
+            "Gujarati": 0.7142857142857143,
+            "Maharashtrian": 0.7134502923976608,
+            "Punjabi": 0.7038834951456311,
+            "Goan": 0.35251798561151076,
+            "Karnataka": 0.6971830985915493,
+            "Rajasthani": 0.6973684210526315
+          },
+          "per_cuisine_population": {
+            "Kerala": 1344,
+            "Tamil": 380,
+            "Bengali": 397,
+            "Andhra": 270,
+            "Gujarati": 189,
+            "Maharashtrian": 171,
+            "Punjabi": 206,
+            "Goan": 139,
+            "Karnataka": 142,
+            "Rajasthani": 76
+          }
+        },
+        "coconut": {
+          "popularity": {
+            "rate": 1.0,
+            "mean_count": 1.7509197939661516
+          },
+          "blind_reranker": {
+            "rate": 0.8226637233259749,
+            "mean_count": 1.0813097866077999
+          },
+          "conditioned_constant": {
+            "rate": 0.7266372332597498,
+            "mean_count": 0.8701250919793966
+          },
+          "conditioned_reranker": {
+            "rate": 0.6924208977189109,
+            "mean_count": 0.8395879323031641
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.13024282560706402,
+            "ci99": [
+              -0.15313197081871063,
+              -0.10893852468309952
+            ]
+          },
+          "population": 2718,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.9112519809825673,
+            "Tamil": 0.938375350140056,
+            "Bengali": 0.6916890080428955,
+            "Andhra": 0.8401486988847584,
+            "Gujarati": 0.4892966360856269,
+            "Maharashtrian": 0.9095744680851063,
+            "Punjabi": 0.0035587188612099642,
+            "Goan": 0.8734177215189873,
+            "Karnataka": 1.0,
+            "Rajasthani": 0.03816793893129771
+          },
+          "per_cuisine_population": {
+            "Kerala": 631,
+            "Tamil": 357,
+            "Bengali": 373,
+            "Andhra": 269,
+            "Gujarati": 327,
+            "Maharashtrian": 188,
+            "Punjabi": 281,
+            "Goan": 79,
+            "Karnataka": 82,
+            "Rajasthani": 131
+          }
+        },
+        "egg": {
+          "popularity": {
+            "rate": 0.0,
+            "mean_count": 0.0
+          },
+          "blind_reranker": {
+            "rate": 0.2078245701470222,
+            "mean_count": 0.2128083727884376
+          },
+          "conditioned_constant": {
+            "rate": 0.21455270371293297,
+            "mean_count": 0.22053326688263145
+          },
+          "conditioned_reranker": {
+            "rate": 0.20333914776974832,
+            "mean_count": 0.2100672813356591
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.00448542237727386,
+            "ci99": [
+              -0.018387223382826483,
+              0.01017887713232445
+            ]
+          },
+          "population": 4013,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.48103309120258275,
+            "Tamil": 0.1346153846153846,
+            "Bengali": 0.1547911547911548,
+            "Andhra": 0.07964601769911504,
+            "Gujarati": 0.0,
+            "Maharashtrian": 0.006688963210702341,
+            "Punjabi": 0.0035460992907801418,
+            "Goan": 0.3380281690140845,
+            "Karnataka": 0.009433962264150943,
+            "Rajasthani": 0.0
+          },
+          "per_cuisine_population": {
+            "Kerala": 1239,
+            "Tamil": 572,
+            "Bengali": 407,
+            "Andhra": 339,
+            "Gujarati": 383,
+            "Maharashtrian": 299,
+            "Punjabi": 282,
+            "Goan": 142,
+            "Karnataka": 212,
+            "Rajasthani": 138
+          }
+        },
+        "fenugreek": {
+          "popularity": {
+            "rate": 0.9317126468178093,
+            "mean_count": 0.9317126468178093
+          },
+          "blind_reranker": {
+            "rate": 0.48347446052990983,
+            "mean_count": 0.48347446052990983
+          },
+          "conditioned_constant": {
+            "rate": 0.43321496858781755,
+            "mean_count": 0.43321496858781755
+          },
+          "conditioned_reranker": {
+            "rate": 0.44332149685878175,
+            "mean_count": 0.44332149685878175
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.040152963671128104,
+            "ci99": [
+              -0.05719878070941901,
+              -0.023488198056492555
+            ]
+          },
+          "population": 3661,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.42602633617350893,
+            "Tamil": 0.4376278118609407,
+            "Bengali": 0.03926701570680628,
+            "Andhra": 0.6,
+            "Gujarati": 0.7335640138408305,
+            "Maharashtrian": 0.23741007194244604,
+            "Punjabi": 0.8894009216589862,
+            "Goan": 0.11267605633802817,
+            "Karnataka": 0.6521739130434783,
+            "Rajasthani": 0.6410256410256411
+          },
+          "per_cuisine_population": {
+            "Kerala": 1291,
+            "Tamil": 489,
+            "Bengali": 382,
+            "Andhra": 295,
+            "Gujarati": 289,
+            "Maharashtrian": 278,
+            "Punjabi": 217,
+            "Goan": 142,
+            "Karnataka": 161,
+            "Rajasthani": 117
+          }
+        },
+        "milk": {
+          "popularity": {
+            "rate": 1.0,
+            "mean_count": 1.0310778914240755
+          },
+          "blind_reranker": {
+            "rate": 0.5625491738788355,
+            "mean_count": 0.8501180173092053
+          },
+          "conditioned_constant": {
+            "rate": 0.5668764752163651,
+            "mean_count": 0.8957513768686074
+          },
+          "conditioned_reranker": {
+            "rate": 0.5405192761605035,
+            "mean_count": 0.8540519276160503
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.022029897718332022,
+            "ci99": [
+              -0.04597283159853039,
+              0.00039484616705128315
+            ]
+          },
+          "population": 2542,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.4855371900826446,
+            "Tamil": 0.4092009685230024,
+            "Bengali": 0.6880733944954128,
+            "Andhra": 0.49107142857142855,
+            "Gujarati": 0.8493975903614458,
+            "Maharashtrian": 0.46629213483146065,
+            "Punjabi": 0.989010989010989,
+            "Goan": 0.2605042016806723,
+            "Karnataka": 0.7058823529411765,
+            "Rajasthani": 1.0
+          },
+          "per_cuisine_population": {
+            "Kerala": 968,
+            "Tamil": 413,
+            "Bengali": 218,
+            "Andhra": 224,
+            "Gujarati": 166,
+            "Maharashtrian": 178,
+            "Punjabi": 91,
+            "Goan": 119,
+            "Karnataka": 119,
+            "Rajasthani": 46
+          }
+        },
+        "mustard": {
+          "popularity": {
+            "rate": 1.0,
+            "mean_count": 1.0
+          },
+          "blind_reranker": {
+            "rate": 0.5651547876169907,
+            "mean_count": 0.6418286537077034
+          },
+          "conditioned_constant": {
+            "rate": 0.556515478761699,
+            "mean_count": 0.5795536357091433
+          },
+          "conditioned_reranker": {
+            "rate": 0.5482361411087113,
+            "mean_count": 0.5662347012239021
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.016918646508279338,
+            "ci99": [
+              -0.03601662661197309,
+              1.8070112034267315e-06
+            ]
+          },
+          "population": 2778,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.529064039408867,
+            "Tamil": 0.6715542521994134,
+            "Bengali": 0.5625,
+            "Andhra": 0.6739130434782609,
+            "Gujarati": 0.6467889908256881,
+            "Maharashtrian": 0.6275510204081632,
+            "Punjabi": 0.1732283464566929,
+            "Goan": 0.4772727272727273,
+            "Karnataka": 0.7022900763358778,
+            "Rajasthani": 0.5353535353535354
+          },
+          "per_cuisine_population": {
+            "Kerala": 1015,
+            "Tamil": 341,
+            "Bengali": 208,
+            "Andhra": 184,
+            "Gujarati": 218,
+            "Maharashtrian": 196,
+            "Punjabi": 254,
+            "Goan": 132,
+            "Karnataka": 131,
+            "Rajasthani": 99
+          }
+        },
+        "shellfish": {
+          "popularity": {
+            "rate": 0.0,
+            "mean_count": 0.0
+          },
+          "blind_reranker": {
+            "rate": 0.029347562454523406,
+            "mean_count": 0.029347562454523406
+          },
+          "conditioned_constant": {
+            "rate": 0.06597138006306087,
+            "mean_count": 0.06597138006306087
+          },
+          "conditioned_reranker": {
+            "rate": 0.06257579432452098,
+            "mean_count": 0.06281833616298811
+          },
+          "conditioned_minus_blind": {
+            "delta": 0.03322823186999758,
+            "ci99": [
+              0.024750676250146427,
+              0.04231574260145337
+            ]
+          },
+          "population": 4123,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.1216012084592145,
+            "Tamil": 0.0,
+            "Bengali": 0.09685230024213075,
+            "Andhra": 0.0,
+            "Gujarati": 0.0,
+            "Maharashtrian": 0.0,
+            "Punjabi": 0.0,
+            "Goan": 0.41911764705882354,
+            "Karnataka": 0.0,
+            "Rajasthani": 0.0
+          },
+          "per_cuisine_population": {
+            "Kerala": 1324,
+            "Tamil": 587,
+            "Bengali": 413,
+            "Andhra": 342,
+            "Gujarati": 383,
+            "Maharashtrian": 299,
+            "Punjabi": 288,
+            "Goan": 136,
+            "Karnataka": 213,
+            "Rajasthani": 138
+          }
+        },
+        "tamarind": {
+          "popularity": {
+            "rate": 0.08406258286926545,
+            "mean_count": 0.08406258286926545
+          },
+          "blind_reranker": {
+            "rate": 0.3084062582869265,
+            "mean_count": 0.3084062582869265
+          },
+          "conditioned_constant": {
+            "rate": 0.28507027313709893,
+            "mean_count": 0.28507027313709893
+          },
+          "conditioned_reranker": {
+            "rate": 0.2853354547865288,
+            "mean_count": 0.2853354547865288
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.023070803500397773,
+            "ci99": [
+              -0.038696563610634505,
+              -0.008438754204693982
+            ]
+          },
+          "population": 3771,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.3169984686064318,
+            "Tamil": 0.5161290322580645,
+            "Bengali": 0.0,
+            "Andhra": 0.7056603773584905,
+            "Gujarati": 0.038781163434903045,
+            "Maharashtrian": 0.25461254612546125,
+            "Punjabi": 0.0,
+            "Goan": 0.6018518518518519,
+            "Karnataka": 0.5471698113207547,
+            "Rajasthani": 0.0
+          },
+          "per_cuisine_population": {
+            "Kerala": 1306,
+            "Tamil": 465,
+            "Bengali": 416,
+            "Andhra": 265,
+            "Gujarati": 361,
+            "Maharashtrian": 271,
+            "Punjabi": 285,
+            "Goan": 108,
+            "Karnataka": 159,
+            "Rajasthani": 135
+          }
+        }
+      },
+      "replay": "saved NDCG@20 arrays reproduced for both arms"
+    },
+    {
+      "seed": 12093024,
+      "test_recipes": 4299,
+      "rates": {
+        "asafoetida": {
+          "popularity": {
+            "rate": 1.0,
+            "mean_count": 1.0
+          },
+          "blind_reranker": {
+            "rate": 0.5062130177514793,
+            "mean_count": 0.5142011834319526
+          },
+          "conditioned_constant": {
+            "rate": 0.43698224852071005,
+            "mean_count": 0.44822485207100593
+          },
+          "conditioned_reranker": {
+            "rate": 0.42958579881656805,
+            "mean_count": 0.43875739644970413
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.07662721893491124,
+            "ci99": [
+              -0.09385237275876206,
+              -0.05992586130653829
+            ]
+          },
+          "population": 3380,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.2445993031358885,
+            "Tamil": 0.6153846153846154,
+            "Bengali": 0.2647058823529412,
+            "Andhra": 0.644,
+            "Gujarati": 0.6534090909090909,
+            "Maharashtrian": 0.6852791878172588,
+            "Punjabi": 0.6435643564356436,
+            "Goan": 0.45185185185185184,
+            "Karnataka": 0.7876106194690266,
+            "Rajasthani": 0.6811594202898551
+          },
+          "per_cuisine_population": {
+            "Kerala": 1435,
+            "Tamil": 429,
+            "Bengali": 374,
+            "Andhra": 250,
+            "Gujarati": 176,
+            "Maharashtrian": 197,
+            "Punjabi": 202,
+            "Goan": 135,
+            "Karnataka": 113,
+            "Rajasthani": 69
+          }
+        },
+        "coconut": {
+          "popularity": {
+            "rate": 1.0,
+            "mean_count": 1.7385645221271848
+          },
+          "blind_reranker": {
+            "rate": 0.8103384157679435,
+            "mean_count": 1.0442543696541464
+          },
+          "conditioned_constant": {
+            "rate": 0.72703607288955,
+            "mean_count": 0.8612867236891038
+          },
+          "conditioned_reranker": {
+            "rate": 0.7184827073261435,
+            "mean_count": 0.8531052435849759
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.09185570844179992,
+            "ci99": [
+              -0.11420075808895075,
+              -0.06860539041769609
+            ]
+          },
+          "population": 2689,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.9059701492537313,
+            "Tamil": 0.9596977329974811,
+            "Bengali": 0.7053571428571429,
+            "Andhra": 0.8871595330739299,
+            "Gujarati": 0.5,
+            "Maharashtrian": 0.87,
+            "Punjabi": 0.011320754716981131,
+            "Goan": 0.8955223880597015,
+            "Karnataka": 1.0,
+            "Rajasthani": 0.057692307692307696
+          },
+          "per_cuisine_population": {
+            "Kerala": 670,
+            "Tamil": 397,
+            "Bengali": 336,
+            "Andhra": 257,
+            "Gujarati": 314,
+            "Maharashtrian": 200,
+            "Punjabi": 265,
+            "Goan": 67,
+            "Karnataka": 79,
+            "Rajasthani": 104
+          }
+        },
+        "egg": {
+          "popularity": {
+            "rate": 0.0,
+            "mean_count": 0.0
+          },
+          "blind_reranker": {
+            "rate": 0.21515831463475443,
+            "mean_count": 0.2161555721765146
+          },
+          "conditioned_constant": {
+            "rate": 0.22712540513587634,
+            "mean_count": 0.23136374968835702
+          },
+          "conditioned_reranker": {
+            "rate": 0.21790077287459486,
+            "mean_count": 0.22114185988531537
+          },
+          "conditioned_minus_blind": {
+            "delta": 0.002742458239840439,
+            "ci99": [
+              -0.011366520428060384,
+              0.018004105977781928
+            ]
+          },
+          "population": 4011,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.5112107623318386,
+            "Tamil": 0.1342062193126023,
+            "Bengali": 0.16752577319587628,
+            "Andhra": 0.06583072100313479,
+            "Gujarati": 0.0,
+            "Maharashtrian": 0.003257328990228013,
+            "Punjabi": 0.0,
+            "Goan": 0.15555555555555556,
+            "Karnataka": 0.0,
+            "Rajasthani": 0.0
+          },
+          "per_cuisine_population": {
+            "Kerala": 1338,
+            "Tamil": 611,
+            "Bengali": 388,
+            "Andhra": 319,
+            "Gujarati": 346,
+            "Maharashtrian": 307,
+            "Punjabi": 265,
+            "Goan": 135,
+            "Karnataka": 189,
+            "Rajasthani": 113
+          }
+        },
+        "fenugreek": {
+          "popularity": {
+            "rate": 0.9426494345718901,
+            "mean_count": 0.9426494345718901
+          },
+          "blind_reranker": {
+            "rate": 0.4868066774367259,
+            "mean_count": 0.4868066774367259
+          },
+          "conditioned_constant": {
+            "rate": 0.4388799138395261,
+            "mean_count": 0.4388799138395261
+          },
+          "conditioned_reranker": {
+            "rate": 0.421917070543888,
+            "mean_count": 0.421917070543888
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.06488960689283792,
+            "ci99": [
+              -0.08355833123537282,
+              -0.04671618623714937
+            ]
+          },
+          "population": 3714,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.39202898550724635,
+            "Tamil": 0.42293233082706766,
+            "Bengali": 0.02997275204359673,
+            "Andhra": 0.6072727272727273,
+            "Gujarati": 0.7011070110701108,
+            "Maharashtrian": 0.25838926174496646,
+            "Punjabi": 0.8181818181818182,
+            "Goan": 0.23648648648648649,
+            "Karnataka": 0.6474820143884892,
+            "Rajasthani": 0.631578947368421
+          },
+          "per_cuisine_population": {
+            "Kerala": 1380,
+            "Tamil": 532,
+            "Bengali": 367,
+            "Andhra": 275,
+            "Gujarati": 271,
+            "Maharashtrian": 298,
+            "Punjabi": 209,
+            "Goan": 148,
+            "Karnataka": 139,
+            "Rajasthani": 95
+          }
+        },
+        "milk": {
+          "popularity": {
+            "rate": 1.0,
+            "mean_count": 1.03770620581304
+          },
+          "blind_reranker": {
+            "rate": 0.5813040062843676,
+            "mean_count": 0.8739198743126473
+          },
+          "conditioned_constant": {
+            "rate": 0.5561665357423409,
+            "mean_count": 0.8805970149253731
+          },
+          "conditioned_reranker": {
+            "rate": 0.5699135899450117,
+            "mean_count": 0.9147682639434407
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.011390416339355853,
+            "ci99": [
+              -0.03632099968582499,
+              0.011476211032116723
+            ]
+          },
+          "population": 2546,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.5429389312977099,
+            "Tamil": 0.44144144144144143,
+            "Bengali": 0.7074468085106383,
+            "Andhra": 0.5734597156398105,
+            "Gujarati": 0.9236111111111112,
+            "Maharashtrian": 0.5174418604651163,
+            "Punjabi": 0.9888888888888889,
+            "Goan": 0.21052631578947367,
+            "Karnataka": 0.6442307692307693,
+            "Rajasthani": 0.967741935483871
+          },
+          "per_cuisine_population": {
+            "Kerala": 1048,
+            "Tamil": 444,
+            "Bengali": 188,
+            "Andhra": 211,
+            "Gujarati": 144,
+            "Maharashtrian": 172,
+            "Punjabi": 90,
+            "Goan": 114,
+            "Karnataka": 104,
+            "Rajasthani": 31
+          }
+        },
+        "mustard": {
+          "popularity": {
+            "rate": 1.0,
+            "mean_count": 1.0
+          },
+          "blind_reranker": {
+            "rate": 0.5645730416372619,
+            "mean_count": 0.644318983768525
+          },
+          "conditioned_constant": {
+            "rate": 0.5490472829922372,
+            "mean_count": 0.5716302046577276
+          },
+          "conditioned_reranker": {
+            "rate": 0.5352858151023289,
+            "mean_count": 0.5603387438249824
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.02928722653493296,
+            "ci99": [
+              -0.04524367500821762,
+              -0.012448921503274755
+            ]
+          },
+          "population": 2834,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.5161290322580645,
+            "Tamil": 0.6107954545454546,
+            "Bengali": 0.5523809523809524,
+            "Andhra": 0.6666666666666666,
+            "Gujarati": 0.6181818181818182,
+            "Maharashtrian": 0.5565610859728507,
+            "Punjabi": 0.18828451882845187,
+            "Goan": 0.5354330708661418,
+            "Karnataka": 0.7314814814814815,
+            "Rajasthani": 0.5978260869565217
+          },
+          "per_cuisine_population": {
+            "Kerala": 1085,
+            "Tamil": 352,
+            "Bengali": 210,
+            "Andhra": 180,
+            "Gujarati": 220,
+            "Maharashtrian": 221,
+            "Punjabi": 239,
+            "Goan": 127,
+            "Karnataka": 108,
+            "Rajasthani": 92
+          }
+        },
+        "shellfish": {
+          "popularity": {
+            "rate": 0.0,
+            "mean_count": 0.0
+          },
+          "blind_reranker": {
+            "rate": 0.04020221473278768,
+            "mean_count": 0.04020221473278768
+          },
+          "conditioned_constant": {
+            "rate": 0.07342320654790563,
+            "mean_count": 0.07342320654790563
+          },
+          "conditioned_reranker": {
+            "rate": 0.06740491092922485,
+            "mean_count": 0.06740491092922485
+          },
+          "conditioned_minus_blind": {
+            "delta": 0.02720269619643717,
+            "ci99": [
+              0.01846792313612727,
+              0.03592103263433614
+            ]
+          },
+          "population": 4154,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.15538674033149172,
+            "Tamil": 0.0,
+            "Bengali": 0.041884816753926704,
+            "Andhra": 0.0,
+            "Gujarati": 0.0,
+            "Maharashtrian": 0.0,
+            "Punjabi": 0.0,
+            "Goan": 0.3,
+            "Karnataka": 0.0,
+            "Rajasthani": 0.0
+          },
+          "per_cuisine_population": {
+            "Kerala": 1448,
+            "Tamil": 642,
+            "Bengali": 382,
+            "Andhra": 323,
+            "Gujarati": 348,
+            "Maharashtrian": 311,
+            "Punjabi": 270,
+            "Goan": 130,
+            "Karnataka": 187,
+            "Rajasthani": 113
+          }
+        },
+        "tamarind": {
+          "popularity": {
+            "rate": 0.19112271540469974,
+            "mean_count": 0.19112271540469974
+          },
+          "blind_reranker": {
+            "rate": 0.32297650130548305,
+            "mean_count": 0.32297650130548305
+          },
+          "conditioned_constant": {
+            "rate": 0.30548302872062666,
+            "mean_count": 0.30548302872062666
+          },
+          "conditioned_reranker": {
+            "rate": 0.29112271540469975,
+            "mean_count": 0.29112271540469975
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.03185378590078329,
+            "ci99": [
+              -0.04769509110342817,
+              -0.015174925556708583
+            ]
+          },
+          "population": 3830,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.29432624113475175,
+            "Tamil": 0.5328185328185329,
+            "Bengali": 0.0025252525252525255,
+            "Andhra": 0.6796875,
+            "Gujarati": 0.024691358024691357,
+            "Maharashtrian": 0.26936026936026936,
+            "Punjabi": 0.003745318352059925,
+            "Goan": 0.65,
+            "Karnataka": 0.6291390728476821,
+            "Rajasthani": 0.0
+          },
+          "per_cuisine_population": {
+            "Kerala": 1410,
+            "Tamil": 518,
+            "Bengali": 396,
+            "Andhra": 256,
+            "Gujarati": 324,
+            "Maharashtrian": 297,
+            "Punjabi": 267,
+            "Goan": 100,
+            "Karnataka": 151,
+            "Rajasthani": 111
+          }
+        }
+      },
+      "replay": "saved NDCG@20 arrays reproduced for both arms"
+    },
+    {
+      "seed": 12093025,
+      "test_recipes": 4258,
+      "rates": {
+        "asafoetida": {
+          "popularity": {
+            "rate": 1.0,
+            "mean_count": 1.0
+          },
+          "blind_reranker": {
+            "rate": 0.4939503932244404,
+            "mean_count": 0.49939503932244406
+          },
+          "conditioned_constant": {
+            "rate": 0.43708408953418026,
+            "mean_count": 0.44494857834240775
+          },
+          "conditioned_reranker": {
+            "rate": 0.40653357531760437,
+            "mean_count": 0.41712038717483363
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.08741681790683606,
+            "ci99": [
+              -0.1046730520576289,
+              -0.06949772382397576
+            ]
+          },
+          "population": 3306,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.20146520146520147,
+            "Tamil": 0.6627634660421545,
+            "Bengali": 0.24795640326975477,
+            "Andhra": 0.6008583690987125,
+            "Gujarati": 0.6473988439306358,
+            "Maharashtrian": 0.7071823204419889,
+            "Punjabi": 0.5466666666666666,
+            "Goan": 0.36904761904761907,
+            "Karnataka": 0.7927927927927928,
+            "Rajasthani": 0.75
+          },
+          "per_cuisine_population": {
+            "Kerala": 1365,
+            "Tamil": 427,
+            "Bengali": 367,
+            "Andhra": 233,
+            "Gujarati": 173,
+            "Maharashtrian": 181,
+            "Punjabi": 225,
+            "Goan": 168,
+            "Karnataka": 111,
+            "Rajasthani": 56
+          }
+        },
+        "coconut": {
+          "popularity": {
+            "rate": 1.0,
+            "mean_count": 1.735129068462402
+          },
+          "blind_reranker": {
+            "rate": 0.835016835016835,
+            "mean_count": 1.060231949120838
+          },
+          "conditioned_constant": {
+            "rate": 0.7388701833146277,
+            "mean_count": 0.8713056490834269
+          },
+          "conditioned_reranker": {
+            "rate": 0.6936026936026936,
+            "mean_count": 0.833146277590722
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.1414141414141414,
+            "ci99": [
+              -0.16407316700700605,
+              -0.11648842059172732
+            ]
+          },
+          "population": 2673,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.8987341772151899,
+            "Tamil": 0.9506172839506173,
+            "Bengali": 0.6801242236024845,
+            "Andhra": 0.8443579766536965,
+            "Gujarati": 0.43866171003717475,
+            "Maharashtrian": 0.9182692307692307,
+            "Punjabi": 0.0,
+            "Goan": 0.8645833333333334,
+            "Karnataka": 1.0,
+            "Rajasthani": 0.019417475728155338
+          },
+          "per_cuisine_population": {
+            "Kerala": 632,
+            "Tamil": 405,
+            "Bengali": 322,
+            "Andhra": 257,
+            "Gujarati": 269,
+            "Maharashtrian": 208,
+            "Punjabi": 310,
+            "Goan": 96,
+            "Karnataka": 71,
+            "Rajasthani": 103
+          }
+        },
+        "egg": {
+          "popularity": {
+            "rate": 0.0,
+            "mean_count": 0.0
+          },
+          "blind_reranker": {
+            "rate": 0.20684448917966783,
+            "mean_count": 0.2078510317060896
+          },
+          "conditioned_constant": {
+            "rate": 0.22194262707599396,
+            "mean_count": 0.22471061902365375
+          },
+          "conditioned_reranker": {
+            "rate": 0.2166582788122798,
+            "mean_count": 0.22043281328636136
+          },
+          "conditioned_minus_blind": {
+            "delta": 0.009813789632611978,
+            "ci99": [
+              -0.0062160779952986755,
+              0.025197074495973165
+            ]
+          },
+          "population": 3974,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.5372424722662441,
+            "Tamil": 0.12641815235008103,
+            "Bengali": 0.11796246648793565,
+            "Andhra": 0.10862619808306709,
+            "Gujarati": 0.0,
+            "Maharashtrian": 0.0,
+            "Punjabi": 0.012698412698412698,
+            "Goan": 0.13855421686746988,
+            "Karnataka": 0.0,
+            "Rajasthani": 0.0
+          },
+          "per_cuisine_population": {
+            "Kerala": 1262,
+            "Tamil": 617,
+            "Bengali": 373,
+            "Andhra": 313,
+            "Gujarati": 324,
+            "Maharashtrian": 304,
+            "Punjabi": 315,
+            "Goan": 166,
+            "Karnataka": 191,
+            "Rajasthani": 109
+          }
+        },
+        "fenugreek": {
+          "popularity": {
+            "rate": 0.9383487235198262,
+            "mean_count": 0.9383487235198262
+          },
+          "blind_reranker": {
+            "rate": 0.4660510592069527,
+            "mean_count": 0.4660510592069527
+          },
+          "conditioned_constant": {
+            "rate": 0.44269418794133625,
+            "mean_count": 0.44269418794133625
+          },
+          "conditioned_reranker": {
+            "rate": 0.428843020097773,
+            "mean_count": 0.428843020097773
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.037208039109179795,
+            "ci99": [
+              -0.05507323067696811,
+              -0.019316574538808015
+            ]
+          },
+          "population": 3682,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.3686635944700461,
+            "Tamil": 0.4612546125461255,
+            "Bengali": 0.04132231404958678,
+            "Andhra": 0.56,
+            "Gujarati": 0.7204724409448819,
+            "Maharashtrian": 0.2808219178082192,
+            "Punjabi": 0.8477366255144033,
+            "Goan": 0.2611111111111111,
+            "Karnataka": 0.6830985915492958,
+            "Rajasthani": 0.7303370786516854
+          },
+          "per_cuisine_population": {
+            "Kerala": 1302,
+            "Tamil": 542,
+            "Bengali": 363,
+            "Andhra": 275,
+            "Gujarati": 254,
+            "Maharashtrian": 292,
+            "Punjabi": 243,
+            "Goan": 180,
+            "Karnataka": 142,
+            "Rajasthani": 89
+          }
+        },
+        "milk": {
+          "popularity": {
+            "rate": 1.0,
+            "mean_count": 1.0387368421052632
+          },
+          "blind_reranker": {
+            "rate": 0.5637894736842105,
+            "mean_count": 0.8143157894736842
+          },
+          "conditioned_constant": {
+            "rate": 0.5469473684210526,
+            "mean_count": 0.8475789473684211
+          },
+          "conditioned_reranker": {
+            "rate": 0.5191578947368422,
+            "mean_count": 0.8138947368421052
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.04463157894736842,
+            "ci99": [
+              -0.07098007276171829,
+              -0.01927811200492347
+            ]
+          },
+          "population": 2375,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.495114006514658,
+            "Tamil": 0.3858447488584475,
+            "Bengali": 0.6706586826347305,
+            "Andhra": 0.45408163265306123,
+            "Gujarati": 0.8688524590163934,
+            "Maharashtrian": 0.5263157894736842,
+            "Punjabi": 1.0,
+            "Goan": 0.13986013986013987,
+            "Karnataka": 0.7373737373737373,
+            "Rajasthani": 1.0
+          },
+          "per_cuisine_population": {
+            "Kerala": 921,
+            "Tamil": 438,
+            "Bengali": 167,
+            "Andhra": 196,
+            "Gujarati": 122,
+            "Maharashtrian": 171,
+            "Punjabi": 77,
+            "Goan": 143,
+            "Karnataka": 99,
+            "Rajasthani": 41
+          }
+        },
+        "mustard": {
+          "popularity": {
+            "rate": 1.0,
+            "mean_count": 1.0
+          },
+          "blind_reranker": {
+            "rate": 0.562718990889979,
+            "mean_count": 0.6366503153468815
+          },
+          "conditioned_constant": {
+            "rate": 0.5662228451296426,
+            "mean_count": 0.5911002102312544
+          },
+          "conditioned_reranker": {
+            "rate": 0.54239663629993,
+            "mean_count": 0.5641205325858444
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.020322354590049056,
+            "ci99": [
+              -0.03527885915799475,
+              -0.0038245250389563144
+            ]
+          },
+          "population": 2854,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.5009523809523809,
+            "Tamil": 0.6519337016574586,
+            "Bengali": 0.5913461538461539,
+            "Andhra": 0.7027027027027027,
+            "Gujarati": 0.6470588235294118,
+            "Maharashtrian": 0.6153846153846154,
+            "Punjabi": 0.20422535211267606,
+            "Goan": 0.5131578947368421,
+            "Karnataka": 0.7127659574468085,
+            "Rajasthani": 0.6555555555555556
+          },
+          "per_cuisine_population": {
+            "Kerala": 1050,
+            "Tamil": 362,
+            "Bengali": 208,
+            "Andhra": 185,
+            "Gujarati": 221,
+            "Maharashtrian": 208,
+            "Punjabi": 284,
+            "Goan": 152,
+            "Karnataka": 94,
+            "Rajasthani": 90
+          }
+        },
+        "shellfish": {
+          "popularity": {
+            "rate": 0.0,
+            "mean_count": 0.0
+          },
+          "blind_reranker": {
+            "rate": 0.03978520868928484,
+            "mean_count": 0.03978520868928484
+          },
+          "conditioned_constant": {
+            "rate": 0.060288015621186235,
+            "mean_count": 0.060288015621186235
+          },
+          "conditioned_reranker": {
+            "rate": 0.06004393458628265,
+            "mean_count": 0.060288015621186235
+          },
+          "conditioned_minus_blind": {
+            "delta": 0.020258725896997804,
+            "ci99": [
+              0.011505395515106097,
+              0.028761475654523302
+            ]
+          },
+          "population": 4097,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.11331861662987491,
+            "Tamil": 0.0,
+            "Bengali": 0.01092896174863388,
+            "Andhra": 0.0,
+            "Gujarati": 0.0,
+            "Maharashtrian": 0.0,
+            "Punjabi": 0.0,
+            "Goan": 0.5365853658536586,
+            "Karnataka": 0.0,
+            "Rajasthani": 0.0
+          },
+          "per_cuisine_population": {
+            "Kerala": 1359,
+            "Tamil": 639,
+            "Bengali": 366,
+            "Andhra": 321,
+            "Gujarati": 324,
+            "Maharashtrian": 304,
+            "Punjabi": 320,
+            "Goan": 164,
+            "Karnataka": 191,
+            "Rajasthani": 109
+          }
+        },
+        "tamarind": {
+          "popularity": {
+            "rate": 0.18893887271765017,
+            "mean_count": 0.18893887271765017
+          },
+          "blind_reranker": {
+            "rate": 0.29716856311193435,
+            "mean_count": 0.29716856311193435
+          },
+          "conditioned_constant": {
+            "rate": 0.29187615771368086,
+            "mean_count": 0.29187615771368086
+          },
+          "conditioned_reranker": {
+            "rate": 0.28764223339507805,
+            "mean_count": 0.28764223339507805
+          },
+          "conditioned_minus_blind": {
+            "delta": -0.00952632971685631,
+            "ci99": [
+              -0.025370928700554584,
+              0.006616766245245227
+            ]
+          },
+          "population": 3779,
+          "per_cuisine_conditioned_reranker": {
+            "Kerala": 0.30149253731343284,
+            "Tamil": 0.5469924812030075,
+            "Bengali": 0.0,
+            "Andhra": 0.6008230452674898,
+            "Gujarati": 0.032362459546925564,
+            "Maharashtrian": 0.20284697508896798,
+            "Punjabi": 0.003194888178913738,
+            "Goan": 0.6666666666666666,
+            "Karnataka": 0.625,
+            "Rajasthani": 0.018518518518518517
+          },
+          "per_cuisine_population": {
+            "Kerala": 1340,
+            "Tamil": 532,
+            "Bengali": 380,
+            "Andhra": 243,
+            "Gujarati": 309,
+            "Maharashtrian": 281,
+            "Punjabi": 313,
+            "Goan": 129,
+            "Karnataka": 144,
+            "Rajasthani": 108
+          }
+        }
+      },
+      "replay": "saved NDCG@20 arrays reproduced for both arms"
+    }
+  ],
+  "summary": {
+    "asafoetida": {
+      "population_mean": 3324.8,
+      "popularity": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "blind_reranker": {
+        "mean": 0.49716073184695986,
+        "min": 0.48665480427046265,
+        "max": 0.5062130177514793
+      },
+      "conditioned_constant": {
+        "mean": 0.43189795494200034,
+        "min": 0.41162514827995256,
+        "max": 0.4420639710319855
+      },
+      "conditioned_reranker": {
+        "mean": 0.41550257429513593,
+        "min": 0.3917556346381969,
+        "max": 0.4351237175618588
+      },
+      "conditioned_minus_blind": {
+        "mean": -0.08165815755182396,
+        "intervals_above_zero": 0,
+        "intervals_below_zero": 5,
+        "n": 5
+      }
+    },
+    "coconut": {
+      "population_mean": 2687.8,
+      "popularity": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "blind_reranker": {
+        "mean": 0.8189348190247964,
+        "min": 0.805716492854384,
+        "max": 0.835016835016835
+      },
+      "conditioned_constant": {
+        "mean": 0.7195018471928651,
+        "min": 0.688086642599278,
+        "max": 0.7388701833146277
+      },
+      "conditioned_reranker": {
+        "mean": 0.6934564048659432,
+        "min": 0.6617328519855595,
+        "max": 0.7184827073261435
+      },
+      "conditioned_minus_blind": {
+        "mean": -0.12547841415885333,
+        "intervals_above_zero": 0,
+        "intervals_below_zero": 5,
+        "n": 5
+      }
+    },
+    "egg": {
+      "population_mean": 3999.8,
+      "popularity": {
+        "mean": 4.848484848484848e-05,
+        "min": 0.0,
+        "max": 0.00024242424242424242
+      },
+      "blind_reranker": {
+        "mean": 0.21201223340003822,
+        "min": 0.20684448917966783,
+        "max": 0.22254545454545455
+      },
+      "conditioned_constant": {
+        "mean": 0.22107907729097437,
+        "min": 0.21413828689370484,
+        "max": 0.22763636363636364
+      },
+      "conditioned_reranker": {
+        "mean": 0.21234087452872022,
+        "min": 0.20333914776974832,
+        "max": 0.21818181818181817
+      },
+      "conditioned_minus_blind": {
+        "mean": 0.0003286411286820199,
+        "intervals_above_zero": 0,
+        "intervals_below_zero": 0,
+        "n": 5
+      }
+    },
+    "fenugreek": {
+      "population_mean": 3680.4,
+      "popularity": {
+        "mean": 0.9390040568280241,
+        "min": 0.9317126468178093,
+        "max": 0.9426494345718901
+      },
+      "blind_reranker": {
+        "mean": 0.46898833724201305,
+        "min": 0.42834267413931143,
+        "max": 0.4868066774367259
+      },
+      "conditioned_constant": {
+        "mean": 0.4306014490855067,
+        "min": 0.39658393381371765,
+        "max": 0.44269418794133625
+      },
+      "conditioned_reranker": {
+        "mean": 0.41738037460087385,
+        "min": 0.3720309580998132,
+        "max": 0.44332149685878175
+      },
+      "conditioned_minus_blind": {
+        "mean": -0.05160796264113916,
+        "intervals_above_zero": 0,
+        "intervals_below_zero": 5,
+        "n": 5
+      }
+    },
+    "milk": {
+      "population_mean": 2487.8,
+      "popularity": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "blind_reranker": {
+        "mean": 0.5670943277626871,
+        "min": 0.5561643835616439,
+        "max": 0.5813040062843676
+      },
+      "conditioned_constant": {
+        "mean": 0.5722310196789928,
+        "min": 0.5469473684210526,
+        "max": 0.5984344422700587
+      },
+      "conditioned_reranker": {
+        "mean": 0.5535197562023207,
+        "min": 0.5191578947368422,
+        "max": 0.5812133072407045
+      },
+      "conditioned_minus_blind": {
+        "mean": -0.01357457156036641,
+        "intervals_above_zero": 1,
+        "intervals_below_zero": 1,
+        "n": 5
+      }
+    },
+    "mustard": {
+      "population_mean": 2812.6,
+      "popularity": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "blind_reranker": {
+        "mean": 0.5596979503019712,
+        "min": 0.5406891495601173,
+        "max": 0.5653537818055071
+      },
+      "conditioned_constant": {
+        "mean": 0.5513204077558378,
+        "min": 0.5221331474381318,
+        "max": 0.5662228451296426
+      },
+      "conditioned_reranker": {
+        "mean": 0.5328432072835753,
+        "min": 0.5001742767514814,
+        "max": 0.5482361411087113
+      },
+      "conditioned_minus_blind": {
+        "mean": -0.026854743018395844,
+        "intervals_above_zero": 0,
+        "intervals_below_zero": 3,
+        "n": 5
+      }
+    },
+    "shellfish": {
+      "population_mean": 4122.8,
+      "popularity": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "blind_reranker": {
+        "mean": 0.03677582913402756,
+        "min": 0.027591349739000747,
+        "max": 0.04695281005454114
+      },
+      "conditioned_constant": {
+        "mean": 0.06257897277664398,
+        "min": 0.053691275167785234,
+        "max": 0.07342320654790563
+      },
+      "conditioned_reranker": {
+        "mean": 0.06186904908660812,
+        "min": 0.052448421575938355,
+        "max": 0.06740491092922485
+      },
+      "conditioned_minus_blind": {
+        "mean": 0.025093219952580553,
+        "intervals_above_zero": 5,
+        "intervals_below_zero": 0,
+        "n": 5
+      }
+    },
+    "tamarind": {
+      "population_mean": 3790.8,
+      "popularity": {
+        "mean": 0.11532267131507412,
+        "min": 0.029381443298969072,
+        "max": 0.19112271540469974
+      },
+      "blind_reranker": {
+        "mean": 0.3071560752453268,
+        "min": 0.29716856311193435,
+        "max": 0.32297650130548305
+      },
+      "conditioned_constant": {
+        "mean": 0.2823543662862079,
+        "min": 0.261340206185567,
+        "max": 0.30548302872062666
+      },
+      "conditioned_reranker": {
+        "mean": 0.2774492090334498,
+        "min": 0.25,
+        "max": 0.29112271540469975
+      },
+      "conditioned_minus_blind": {
+        "mean": -0.029706866211877115,
+        "intervals_above_zero": 0,
+        "intervals_below_zero": 4,
+        "n": 5
+      }
+    }
+  },
+  "hashes": {
+    "lexicon": "76e71f713ccf5bd6e66968df919031b8c8520ab538ac2eebea34ab73e41d74bc",
+    "taxonomy": "ec9797bff8de5551764b29fc35e356b6bb7d6a036524ab48a703e70b9a5b1614",
+    "labels": "b84684a25a5a6945d567c85cc429ef1f006f1fdf027841b09d6d861dafd7f930",
+    "corpus": "ccc5f9fb1062345083718cc24b93edf8c3e05ea3da7127d757782aff39d96f6a",
+    "kg": "8f5076e9d00fc6f5ba3566a88c122c5c55d335d933ddc31dfa94e516ab9b00e5",
+    "setup/gcre_constraint_metrics.py": "8fd823ba234ca11d2bae770760b6676322edb399cf3c6bce0259df143df9401a",
+    "setup/gcre_partition_data.py": "0e46455620b55c44dba8c64bfbd0c8cdc61ea9fa7af9625c0ba7c010548f8edd",
+    "code/learned_recipe_fusion.py": "072ccd1ac4ebd1b84bd23ecf7c99f5c32fbc105e65c53f8287fd776fc485a32e",
+    "docs/GCRE_CONSTRAINTS_2026-11-15/PROTOCOL.md": "bb7ecc75a764921c4185c36c250956727a3f823cc2233874526e5e901859b89c",
+    "class_map": "4ff78962ea55e0a6728f28635eded68430df6d1baae12a3cab61666d1065ad25"
+  },
+  "scope": "Descriptive consistency rates of an unconstrained ranking model; not a safety evaluation; exploratory partitions"
+}

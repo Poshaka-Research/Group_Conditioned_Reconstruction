@@ -1,0 +1,402 @@
+{
+  "seeds": [
+    12093021,
+    12093022,
+    12093023,
+    12093024,
+    12093025
+  ],
+  "score_means": {
+    "Global-free anchor: pooled EASE": 0.6215401325331692,
+    "SVD-AE pooled, paper rank grid": 0.6164997063112971,
+    "SVD-AE pooled, extended rank grid": 0.6172233998704004,
+    "SVD-AE group-local": 0.6540800389749327,
+    "GCRE blind, constant fusion": 0.6599838163953645,
+    "GCRE blind, reranker": 0.6618168520954055,
+    "Frequency control": 0.6781958979027538,
+    "GCRE conditioned, constant fusion": 0.6862847258977022,
+    "GCRE conditioned, reranker": 0.6887362509438038
+  },
+  "score_min": {
+    "Global-free anchor: pooled EASE": 0.6195253468809487,
+    "SVD-AE pooled, paper rank grid": 0.6125637860086174,
+    "SVD-AE pooled, extended rank grid": 0.6146896246319777,
+    "SVD-AE group-local": 0.6511188953019657,
+    "GCRE blind, constant fusion": 0.6574059420268878,
+    "GCRE blind, reranker": 0.6582130645206955,
+    "Frequency control": 0.6739070162963772,
+    "GCRE conditioned, constant fusion": 0.6838118323187803,
+    "GCRE conditioned, reranker": 0.685662220400074
+  },
+  "score_max": {
+    "Global-free anchor: pooled EASE": 0.6246691067621126,
+    "SVD-AE pooled, paper rank grid": 0.6209566051198637,
+    "SVD-AE pooled, extended rank grid": 0.6209566051198637,
+    "SVD-AE group-local": 0.6569691481982305,
+    "GCRE blind, constant fusion": 0.6622155751768659,
+    "GCRE blind, reranker": 0.6640602291910591,
+    "Frequency control": 0.6801761117644538,
+    "GCRE conditioned, constant fusion": 0.6891380541408711,
+    "GCRE conditioned, reranker": 0.6922089992838604
+  },
+  "recall20_means": {
+    "Global-free anchor: pooled EASE": 0.727937529899863,
+    "SVD-AE pooled, paper rank grid": 0.7106057400261216,
+    "SVD-AE pooled, extended rank grid": 0.7131621413103236,
+    "SVD-AE group-local": 0.7550015755303445,
+    "GCRE blind, constant fusion": 0.7585642218589783,
+    "GCRE blind, reranker": 0.7612223625183105,
+    "Frequency control": 0.7817814946174622,
+    "GCRE conditioned, constant fusion": 0.7901517391204834,
+    "GCRE conditioned, reranker": 0.7940573811531066
+  },
+  "per_seed": [
+    {
+      "seed": 12093021,
+      "test_recipes": 4154,
+      "Global-free anchor: pooled EASE": 0.622001719031344,
+      "SVD-AE pooled, paper rank grid": 0.6177626941896632,
+      "SVD-AE pooled, extended rank grid": 0.6177626941896632,
+      "SVD-AE group-local": 0.6530425188248966,
+      "GCRE blind, constant fusion": 0.6601305151878152,
+      "GCRE blind, reranker": 0.6629967020207743,
+      "Frequency control": 0.6772567583703445,
+      "GCRE conditioned, constant fusion": 0.6838118323187803,
+      "GCRE conditioned, reranker": 0.6880851774450377,
+      "contrasts": {
+        "conditioned_reranker_minus_svdae_group_local": {
+          "delta": 0.03504265862014101,
+          "ci99": [
+            0.02878685380810417,
+            0.0414394706177726
+          ],
+          "worst_group": 0.024921215679211635,
+          "positive_groups": 10
+        },
+        "conditioned_reranker_minus_svdae_pooled_extended": {
+          "delta": 0.07032248325537419,
+          "ci99": [
+            0.06365674186837357,
+            0.07693424974701235
+          ],
+          "worst_group": 0.05443170817556687,
+          "positive_groups": 10
+        },
+        "svdae_group_local_minus_svdae_pooled_extended": {
+          "delta": 0.03527982463523319,
+          "ci99": [
+            0.027406822443368443,
+            0.04294038436929953
+          ],
+          "worst_group": 0.010327395034142225,
+          "positive_groups": 10
+        },
+        "blind_reranker_minus_svdae_pooled_extended": {
+          "delta": 0.045234007831110916,
+          "ci99": [
+            0.03947126772986493,
+            0.05133915737378909
+          ],
+          "worst_group": 0.04045499912860499,
+          "positive_groups": 10
+        }
+      }
+    },
+    {
+      "seed": 12093022,
+      "test_recipes": 4369,
+      "Global-free anchor: pooled EASE": 0.6214273911778058,
+      "SVD-AE pooled, paper rank grid": 0.6149552598973853,
+      "SVD-AE pooled, extended rank grid": 0.6164478890695413,
+      "SVD-AE group-local": 0.6545540258221638,
+      "GCRE blind, constant fusion": 0.6585757124015725,
+      "GCRE blind, reranker": 0.6619211201051469,
+      "Frequency control": 0.6801375547051205,
+      "GCRE conditioned, constant fusion": 0.6891380541408711,
+      "GCRE conditioned, reranker": 0.6877331526830223,
+      "contrasts": {
+        "conditioned_reranker_minus_svdae_group_local": {
+          "delta": 0.033179126860858485,
+          "ci99": [
+            0.02693350240530317,
+            0.03965506242055896
+          ],
+          "worst_group": 0.018479020458156088,
+          "positive_groups": 10
+        },
+        "conditioned_reranker_minus_svdae_pooled_extended": {
+          "delta": 0.07128526361348103,
+          "ci99": [
+            0.0643858571896893,
+            0.07801631038017261
+          ],
+          "worst_group": 0.04993758538813166,
+          "positive_groups": 10
+        },
+        "svdae_group_local_minus_svdae_pooled_extended": {
+          "delta": 0.03810613675262255,
+          "ci99": [
+            0.030443476972054153,
+            0.04557843043080273
+          ],
+          "worst_group": 0.01497206425911454,
+          "positive_groups": 10
+        },
+        "blind_reranker_minus_svdae_pooled_extended": {
+          "delta": 0.04547323103560569,
+          "ci99": [
+            0.039524460887825325,
+            0.05133323738705085
+          ],
+          "worst_group": 0.028254987573249707,
+          "positive_groups": 10
+        }
+      }
+    },
+    {
+      "seed": 12093023,
+      "test_recipes": 4281,
+      "Global-free anchor: pooled EASE": 0.6200770988136346,
+      "SVD-AE pooled, paper rank grid": 0.6162601863409559,
+      "SVD-AE pooled, extended rank grid": 0.6162601863409559,
+      "SVD-AE group-local": 0.6569691481982305,
+      "GCRE blind, constant fusion": 0.6622155751768659,
+      "GCRE blind, reranker": 0.6618931446393514,
+      "Frequency control": 0.6795020483774723,
+      "GCRE conditioned, constant fusion": 0.6866316469734016,
+      "GCRE conditioned, reranker": 0.6899917049070247,
+      "contrasts": {
+        "conditioned_reranker_minus_svdae_group_local": {
+          "delta": 0.033022556708794185,
+          "ci99": [
+            0.02631192785271875,
+            0.04027085758667616
+          ],
+          "worst_group": 0.020007604998494,
+          "positive_groups": 10
+        },
+        "conditioned_reranker_minus_svdae_pooled_extended": {
+          "delta": 0.07373151856606888,
+          "ci99": [
+            0.06689578154478708,
+            0.08095421168262162
+          ],
+          "worst_group": 0.05003739344726633,
+          "positive_groups": 10
+        },
+        "svdae_group_local_minus_svdae_pooled_extended": {
+          "delta": 0.04070896185727467,
+          "ci99": [
+            0.032738465970297115,
+            0.04936309250841277
+          ],
+          "worst_group": 0.011043797783138559,
+          "positive_groups": 10
+        },
+        "blind_reranker_minus_svdae_pooled_extended": {
+          "delta": 0.04563295829839562,
+          "ci99": [
+            0.039353610463887474,
+            0.05154277198193706
+          ],
+          "worst_group": 0.03314005417089714,
+          "positive_groups": 10
+        }
+      }
+    },
+    {
+      "seed": 12093024,
+      "test_recipes": 4299,
+      "Global-free anchor: pooled EASE": 0.6195253468809487,
+      "SVD-AE pooled, paper rank grid": 0.6125637860086174,
+      "SVD-AE pooled, extended rank grid": 0.6146896246319777,
+      "SVD-AE group-local": 0.6511188953019657,
+      "GCRE blind, constant fusion": 0.6574059420268878,
+      "GCRE blind, reranker": 0.6582130645206955,
+      "Frequency control": 0.6739070162963772,
+      "GCRE conditioned, constant fusion": 0.6844764835418877,
+      "GCRE conditioned, reranker": 0.685662220400074,
+      "contrasts": {
+        "conditioned_reranker_minus_svdae_group_local": {
+          "delta": 0.03454332509810832,
+          "ci99": [
+            0.02791507639556149,
+            0.04107074854503316
+          ],
+          "worst_group": 0.01170500834329811,
+          "positive_groups": 10
+        },
+        "conditioned_reranker_minus_svdae_pooled_extended": {
+          "delta": 0.07097259576809642,
+          "ci99": [
+            0.06451421625552758,
+            0.0778906518540213
+          ],
+          "worst_group": 0.04856099391395659,
+          "positive_groups": 10
+        },
+        "svdae_group_local_minus_svdae_pooled_extended": {
+          "delta": 0.03642927066998812,
+          "ci99": [
+            0.028850445241857054,
+            0.04428523168822229
+          ],
+          "worst_group": 0.01016214081538787,
+          "positive_groups": 10
+        },
+        "blind_reranker_minus_svdae_pooled_extended": {
+          "delta": 0.04352343988871786,
+          "ci99": [
+            0.037676738758973295,
+            0.049566144851415875
+          ],
+          "worst_group": 0.03328307120377264,
+          "positive_groups": 10
+        }
+      }
+    },
+    {
+      "seed": 12093025,
+      "test_recipes": 4258,
+      "Global-free anchor: pooled EASE": 0.6246691067621126,
+      "SVD-AE pooled, paper rank grid": 0.6209566051198637,
+      "SVD-AE pooled, extended rank grid": 0.6209566051198637,
+      "SVD-AE group-local": 0.6547156067274068,
+      "GCRE blind, constant fusion": 0.6615913371836812,
+      "GCRE blind, reranker": 0.6640602291910591,
+      "Frequency control": 0.6801761117644538,
+      "GCRE conditioned, constant fusion": 0.6873656125135702,
+      "GCRE conditioned, reranker": 0.6922089992838604,
+      "contrasts": {
+        "conditioned_reranker_minus_svdae_group_local": {
+          "delta": 0.03749339255645349,
+          "ci99": [
+            0.03136411169697961,
+            0.044055391051190475
+          ],
+          "worst_group": 0.013791933766139696,
+          "positive_groups": 10
+        },
+        "conditioned_reranker_minus_svdae_pooled_extended": {
+          "delta": 0.07125239416399663,
+          "ci99": [
+            0.06398791906797054,
+            0.07822015595296924
+          ],
+          "worst_group": 0.05187080205012487,
+          "positive_groups": 10
+        },
+        "svdae_group_local_minus_svdae_pooled_extended": {
+          "delta": 0.03375900160754316,
+          "ci99": [
+            0.026080386822983456,
+            0.041523985032927604
+          ],
+          "worst_group": 0.01231180311016032,
+          "positive_groups": 10
+        },
+        "blind_reranker_minus_svdae_pooled_extended": {
+          "delta": 0.04310362407119544,
+          "ci99": [
+            0.03714054396545513,
+            0.049112151477054514
+          ],
+          "worst_group": 0.029054528405510587,
+          "positive_groups": 10
+        }
+      }
+    }
+  ],
+  "contrast_summary": {
+    "conditioned_reranker_minus_svdae_group_local": {
+      "mean": 0.0346562119688711,
+      "min": 0.033022556708794185,
+      "max": 0.03749339255645349,
+      "positive": 5,
+      "intervals_above_zero": 5,
+      "intervals_below_zero": 0,
+      "n": 5,
+      "mean_group_delta": {
+        "Kerala": 0.036055188618439496,
+        "Tamil": 0.034484622918511496,
+        "Bengali": 0.035230477598781604,
+        "Andhra": 0.03810657692720741,
+        "Gujarati": 0.03211076585372034,
+        "Maharashtrian": 0.033778129520008554,
+        "Punjabi": 0.030995644840738756,
+        "Goan": 0.038109086479213836,
+        "Karnataka": 0.03966093460025124,
+        "Rajasthani": 0.028030692331838202
+      }
+    },
+    "conditioned_reranker_minus_svdae_pooled_extended": {
+      "mean": 0.07151285107340344,
+      "min": 0.07032248325537419,
+      "max": 0.07373151856606888,
+      "positive": 5,
+      "intervals_above_zero": 5,
+      "intervals_below_zero": 0,
+      "n": 5,
+      "mean_group_delta": {
+        "Kerala": 0.051616612672679904,
+        "Tamil": 0.058867052679280184,
+        "Bengali": 0.0869068633425076,
+        "Andhra": 0.05466614277783942,
+        "Gujarati": 0.07446574256293505,
+        "Maharashtrian": 0.07226299221336978,
+        "Punjabi": 0.0768696891643214,
+        "Goan": 0.08998739782167905,
+        "Karnataka": 0.07086544121697667,
+        "Rajasthani": 0.07862057628244526
+      }
+    },
+    "svdae_group_local_minus_svdae_pooled_extended": {
+      "mean": 0.03685663910453234,
+      "min": 0.03375900160754316,
+      "max": 0.04070896185727467,
+      "positive": 5,
+      "intervals_above_zero": 5,
+      "intervals_below_zero": 0,
+      "n": 5,
+      "mean_group_delta": {
+        "Kerala": 0.015561424054240417,
+        "Tamil": 0.02438242976076868,
+        "Bengali": 0.051676385743726,
+        "Andhra": 0.016559565850632004,
+        "Gujarati": 0.04235497670921471,
+        "Maharashtrian": 0.038484862693361224,
+        "Punjabi": 0.04587404432358263,
+        "Goan": 0.05187831134246522,
+        "Karnataka": 0.031204506616725435,
+        "Rajasthani": 0.050589883950607074
+      }
+    },
+    "blind_reranker_minus_svdae_pooled_extended": {
+      "mean": 0.044593452225005104,
+      "min": 0.04310362407119544,
+      "max": 0.04563295829839562,
+      "positive": 5,
+      "intervals_above_zero": 5,
+      "intervals_below_zero": 0,
+      "n": 5,
+      "mean_group_delta": {
+        "Kerala": 0.04212162778771482,
+        "Tamil": 0.04148183260111924,
+        "Bengali": 0.05037030574142681,
+        "Andhra": 0.03720965991150692,
+        "Gujarati": 0.045776559299138764,
+        "Maharashtrian": 0.050687419222637566,
+        "Punjabi": 0.044167976733257765,
+        "Goan": 0.04092862900011456,
+        "Karnataka": 0.04890332710247059,
+        "Rajasthani": 0.04428718485066405
+      }
+    }
+  },
+  "inputs": {
+    "comparison_sha256": "2f1117102190d5f894ee816b98ac93766a942859c1fb0be33fe1b358596a2c21",
+    "svdae_summary_sha256": "1d54c7f8471a0d996d6d4deec1b4597f0022a4fb5388f8bed5ab85f2e013c843"
+  },
+  "note": "Partitions overlap and reuse previously inspected recipes; descriptive, not independent replications.",
+  "source_sha256": "0668b6cdcda8b6bc4df5aee4efa51cf65912244829c4c04b1449590bcc197034"
+}

@@ -1,0 +1,42 @@
+{
+  "study": "B",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "contrast": "hier - shrunk",
+  "mean_delta_macro": -0.0008932818565811753,
+  "min": -0.0015774282291852529,
+  "max": 4.036303290417219e-05,
+  "positive": 1,
+  "intervals_above_zero": 0,
+  "intervals_below_zero": 0,
+  "macro_means": {
+    "hier": 0.6690004156193372,
+    "shrunk": 0.6698936974759183
+  },
+  "group_mean_delta": {
+    "Kerala": 0.0004066035753662,
+    "Tamil": 0.0014249455772198621,
+    "Bengali": 0.0009782657581025235,
+    "Andhra": -0.0027427215474667486,
+    "Gujarati": -0.00015022074420727982,
+    "Maharashtrian": -0.001852613141386497,
+    "Punjabi": -0.0008035297241894477,
+    "Goan": 0.0008617471176187892,
+    "Karnataka": -0.0035611756379458535,
+    "Rajasthani": -0.003494119798923302
+  },
+  "scope": "linear stage only; exploratory; overlapping previously inspected partitions",
+  "hier_alpha_counts": {
+    "0.0": 10,
+    "0.5": 12,
+    "0.25": 18,
+    "0.75": 8,
+    "1": 2
+  },
+  "promote": false
+}

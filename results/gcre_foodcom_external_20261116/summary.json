@@ -1,0 +1,129 @@
+{
+  "cuisines": [
+    "caribbean",
+    "chinese",
+    "english",
+    "french",
+    "german",
+    "greek",
+    "indian",
+    "irish",
+    "italian",
+    "japanese",
+    "mexican",
+    "moroccan",
+    "spanish",
+    "thai"
+  ],
+  "recipes": 30246,
+  "confirmatory": {
+    "C1_conditioned_minus_blind": {
+      "delta": 0.025901582299928803,
+      "ci99": [
+        0.020918521484320225,
+        0.030684171343208062
+      ],
+      "draws": 10000,
+      "p_two_sided": 0.0,
+      "holm_p": 0,
+      "holm_reject_at_0.01": true,
+      "holm_p_3": 0
+    },
+    "C2_conditioned_plus_frequency_minus_frequency_control": {
+      "delta": 0.011013982961200625,
+      "ci99": [
+        0.0061699040963495225,
+        0.015764296020069787
+      ],
+      "draws": 10000,
+      "p_two_sided": 0.0,
+      "holm_p": 0,
+      "holm_reject_at_0.01": true,
+      "holm_p_3": 0
+    },
+    "C3_set_id_minus_set_blind": {
+      "delta": 0.020200063729726454,
+      "ci99": [
+        0.01477972569635336,
+        0.025851145178129656
+      ],
+      "draws": 10000,
+      "p_two_sided": 0.0,
+      "holm_p_3": 0,
+      "holm_reject_at_0.01": true
+    }
+  },
+  "descriptive": {
+    "C1_conditioned_minus_blind": {
+      "mean": 0.02839968773049623,
+      "min": 0.025749199378212347,
+      "max": 0.030589624570185363,
+      "intervals_above_zero": 4,
+      "intervals_below_zero": 0
+    },
+    "C2_conditioned_plus_frequency_minus_frequency_control": {
+      "mean": 0.014092873013771972,
+      "min": 0.012846476720668926,
+      "max": 0.015118197441482921,
+      "intervals_above_zero": 4,
+      "intervals_below_zero": 0
+    },
+    "frequency_control_minus_blind": {
+      "mean": 0.014585135333212065,
+      "min": 0.013602150564910525,
+      "max": 0.016594455459980822,
+      "intervals_above_zero": 4,
+      "intervals_below_zero": 0
+    },
+    "C3_set_id_minus_set_blind": {
+      "mean": 0.01741794434422425,
+      "min": 0.014314132568040734,
+      "max": 0.02160164688195017,
+      "intervals_above_zero": 4,
+      "intervals_below_zero": 0
+    },
+    "set_id_minus_linear_conditioned": {
+      "mean": 0.006608445837267735,
+      "min": 0.004129635239704719,
+      "max": 0.010170919119646604,
+      "intervals_above_zero": 2,
+      "intervals_below_zero": 0
+    }
+  },
+  "macro_confirmatory": {
+    "blind_pooled": 0.3383562501420056,
+    "frequency_control": 0.3532438494807338,
+    "conditioned_shrunk": 0.3642578324419344,
+    "conditioned_plus_frequency": 0.3642578324419344,
+    "group_local": 0.34799774549382534,
+    "group_popularity": 0.286937982094735,
+    "set_blind": 0.3541062834246613,
+    "set_id": 0.3743063471543876
+  },
+  "macro_descriptive_mean": {
+    "blind_pooled": 0.3363184828393895,
+    "frequency_control": 0.3509036181726015,
+    "conditioned_shrunk": 0.36471817056988565,
+    "conditioned_plus_frequency": 0.36499649118637345,
+    "group_local": 0.347126370481184,
+    "group_popularity": 0.2865859862617768,
+    "set_blind": 0.3539086720629291,
+    "set_id": 0.37132661640715336
+  },
+  "set_gain_by_group_confirmatory": {
+    "caribbean": 0.016977047031723664,
+    "chinese": 0.011657879193787166,
+    "english": 0.016654425642906312,
+    "french": 0.0035823465057269765,
+    "german": 0.017686617031316916,
+    "greek": 0.0345017851439548,
+    "indian": 0.013783370748616642,
+    "irish": 0.018671972977887506,
+    "italian": 0.010956828388545583,
+    "japanese": 0.04622954925825299,
+    "mexican": 0.01437850018941691,
+    "moroccan": 0.01795096971005566,
+    "spanish": 0.025397032405807783,
+    "thai": 0.034372567988171406
+  }
+}

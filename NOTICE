@@ -1,0 +1,26 @@
+Group-Conditioned Reconstruction Ensembles (GCRE)
+Copyright 2026 Hemprasad Y. Badgujar, Santosh P. Borde and Yogesh Gurav
+
+Code is licensed under Apache License 2.0; see LICENSE. This code license does not grant rights to third-party datasets or excluded material.
+
+Source provenance
+-----------------
+Parts of code/code/ began from the public Apache-2.0 reference implementation of MOPI-HFRS (Zhang et al. 2025, KDD, DOI 10.1145/3690624.3709382) and were substantially modified. The inherited baseline is cited under that DOI.
+
+Data and derived artifacts
+--------------------------
+No primary dataset, processed_data binary/table, individual-level metric vector, or model checkpoint is included in this release.
+
+IndicRecipeNutri v0.2.0 data is subject to CC BY-NC-SA 4.0, with additional CC BY-NC-SA 3.0 terms for FlavorDB-derived content as specified by its provider:
+https://github.com/Poshaka-Research/IndicRecipeNutri-dataset/blob/main/LICENSE-DATA
+If corpus derivatives are released later, preserve applicable attribution, noncommercial and share-alike conditions. No such derivative binary is licensed under this repository's Apache license.
+
+NNMB survey IND-00062 was obtained through FAO/WHO GIFT. The locally retained acknowledgment states attribution, applicable-law and no-endorsement conditions. It does not itself establish a blanket redistribution prohibition. Broader redistribution permission remains unresolved here, so the new publication set withholds survey data and processed derivatives, including the ingredient-dish bridge. The manuscript retains the required survey acknowledgment. No FAO sponsorship or endorsement is implied.
+
+The inherited benchmark bundle distributed through Google Drive has no recorded data redistribution license in this project and is not mirrored. Obtain source inputs through the acquisition instructions instead.
+
+The occasion registry's local LICENSE distinguishes CC BY 4.0 registry material, CC BY-NC-SA 4.0 corpus-linked tables and MIT build scripts. It is an external input, not relicensed by this project.
+
+Historical evidence
+-------------------
+Research records and result provenance may name source repositories, methods and old run environments. Those references identify actual work and are not the identity or remote configuration of this independent project. The legacy-reference report explains retained occurrences.

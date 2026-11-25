@@ -1,0 +1,52 @@
+{
+  "study": "A",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "contrast": "target - zero",
+  "mean_delta_macro": 0.003196401927903024,
+  "min": 0.001596917421293885,
+  "max": 0.006542191261999758,
+  "positive": 5,
+  "intervals_above_zero": 3,
+  "intervals_below_zero": 0,
+  "macro_means": {
+    "target": 0.6697938812685829,
+    "zero": 0.66659747934068
+  },
+  "group_mean_delta": {
+    "Kerala": 0.0004690281917009878,
+    "Tamil": 0.0027563801867230265,
+    "Bengali": 0.0017137589776833836,
+    "Andhra": 0.004199258008207721,
+    "Gujarati": 0.0020819779914500757,
+    "Maharashtrian": 0.003890684267705384,
+    "Punjabi": 0.0032577383240175195,
+    "Goan": 0.003613999250998326,
+    "Karnataka": 0.004595471022051704,
+    "Rajasthani": 0.005385723058492113
+  },
+  "scope": "linear stage only; exploratory; overlapping previously inspected partitions",
+  "target_lambda_edge": 0,
+  "target_mu_edge": 0,
+  "target_selected_lambda_counts": {
+    "500": 29,
+    "1500": 4,
+    "150": 14,
+    "50": 3
+  },
+  "zero_lambda_edge": 7,
+  "zero_mu_edge": 0,
+  "zero_selected_lambda_counts": {
+    "150": 22,
+    "500": 10,
+    "5": 3,
+    "1": 7,
+    "50": 6,
+    "15": 2
+  }
+}

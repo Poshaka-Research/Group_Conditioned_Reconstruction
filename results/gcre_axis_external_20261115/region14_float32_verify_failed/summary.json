@@ -1,0 +1,75 @@
+{
+  "axis": "region14",
+  "groups": [
+    "Andhra Pradesh",
+    "Bihar",
+    "Goa",
+    "Gujarat",
+    "Jammu & Kashmir",
+    "Karnataka",
+    "Kerala",
+    "Maharashtra",
+    "Punjab",
+    "Rajasthan",
+    "Tamil Nadu",
+    "Telangana",
+    "Uttar Pradesh",
+    "West Bengal"
+  ],
+  "seeds": [
+    12093021,
+    12093022,
+    12093023,
+    12093024,
+    12093025
+  ],
+  "recipes": 52575,
+  "C1_conditioned_minus_blind": {
+    "mean": 0.047876793279638355,
+    "min": 0.0374205973311166,
+    "max": 0.05357603885775423,
+    "positive": 5,
+    "intervals_above_zero": 5,
+    "intervals_below_zero": 0
+  },
+  "C2_conditioned_plus_frequency_minus_frequency_control": {
+    "mean": 0.030050964722806744,
+    "min": 0.026944097915543024,
+    "max": 0.03593339534936153,
+    "positive": 5,
+    "intervals_above_zero": 5,
+    "intervals_below_zero": 0
+  },
+  "frequency_control_minus_blind": {
+    "mean": 0.017825828556831617,
+    "min": 0.009581485378580671,
+    "max": 0.022598246833719495,
+    "positive": 5,
+    "intervals_above_zero": 5,
+    "intervals_below_zero": 0
+  },
+  "macro_means": {
+    "blind_pooled": 0.6060670570348453,
+    "frequency_control": 0.623892885591677,
+    "conditioned_shrunk": 0.6539438503144838,
+    "conditioned_plus_frequency": 0.6539438503144838,
+    "group_local": 0.6539464511326871,
+    "group_popularity": 0.5654236444177346
+  },
+  "conditioning_gain_by_group_mean": {
+    "Andhra Pradesh": 0.03859524585413422,
+    "Bihar": 0.07889174637017844,
+    "Goa": 0.0682465635346499,
+    "Gujarat": 0.044645241472217816,
+    "Jammu & Kashmir": 0.09961874179261329,
+    "Karnataka": 0.0324989292897381,
+    "Kerala": 0.03276242528648389,
+    "Maharashtra": 0.037332602974196515,
+    "Punjab": 0.02650845501369924,
+    "Rajasthan": 0.04724184587025744,
+    "Tamil Nadu": 0.023448562428243218,
+    "Telangana": 0.03603276862258372,
+    "Uttar Pradesh": 0.055382184964312034,
+    "West Bengal": 0.049069792441629186
+  }
+}

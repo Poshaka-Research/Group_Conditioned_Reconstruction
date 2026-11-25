@@ -1,0 +1,98 @@
+{
+  "fractions": {
+    "0.5": {
+      "macro": {
+        "gcre2": 0.6939137140087107,
+        "gcre2m": 0.6918919285435483,
+        "abl_ease": 0.6879001474830574,
+        "abl_pooled": 0.6875230564633986,
+        "abl_no_neural": 0.6802606040453051,
+        "abl_no_linear": 0.687430691432375,
+        "set_mixed_alone": 0.6863371390482296,
+        "gcre": 0.6887362509438038,
+        "constant": 0.6862847258977022
+      },
+      "contrasts": {
+        "P3P4_gcre2m_minus_gcre2": {
+          "mean": -0.0020217854651624102,
+          "above": 0,
+          "below": 1
+        },
+        "P1_gcre2_minus_gcre": {
+          "mean": 0.0051774630649068475,
+          "above": 3,
+          "below": 0
+        },
+        "gcre2_minus_constant": {
+          "mean": 0.007628988111008451,
+          "above": 5,
+          "below": 0
+        },
+        "gcre2m_minus_gcre": {
+          "mean": 0.0031556775997444372,
+          "above": 1,
+          "below": 0
+        },
+        "P2_gcre2_minus_abl_ease": {
+          "mean": 0.00601356652565323,
+          "above": 5,
+          "below": 0
+        },
+        "P2_gcre2_minus_abl_pooled": {
+          "mean": 0.0063906575453119814,
+          "above": 5,
+          "below": 0
+        },
+        "P2_gcre2_minus_abl_no_neural": {
+          "mean": 0.013653109963405557,
+          "above": 5,
+          "below": 0
+        },
+        "P2_gcre2_minus_abl_no_linear": {
+          "mean": 0.006483022576335619,
+          "above": 5,
+          "below": 0
+        }
+      },
+      "complete_gcre_level_from_sensitivity": 0.6887362509438038
+    },
+    "0.25": {
+      "macro": {
+        "gcre2": 0.6706424521342331,
+        "gcre2m": 0.6768756084117281,
+        "abl_ease": 0.6512720849572984,
+        "abl_pooled": 0.6437985279551185,
+        "abl_no_neural": 0.6558564002201643,
+        "abl_no_linear": 0.6410061724505756,
+        "set_mixed_alone": 0.6711379563484975
+      },
+      "contrasts": {
+        "P3P4_gcre2m_minus_gcre2": {
+          "mean": 0.006233156277494926,
+          "above": 5,
+          "below": 0
+        }
+      },
+      "complete_gcre_level_from_sensitivity": 0.6581535700510679
+    },
+    "0.75": {
+      "macro": {
+        "gcre2": 0.6452473382881347,
+        "gcre2m": 0.6487095190100807,
+        "abl_ease": 0.636122537212884,
+        "abl_pooled": 0.6366490461091956,
+        "abl_no_neural": 0.6383508715737694,
+        "abl_no_linear": 0.6363186588039007,
+        "set_mixed_alone": 0.6451862632493346
+      },
+      "contrasts": {
+        "P3P4_gcre2m_minus_gcre2": {
+          "mean": 0.003462180721945847,
+          "above": 3,
+          "below": 0
+        }
+      },
+      "complete_gcre_level_from_sensitivity": 0.6442042569145177
+    }
+  }
+}

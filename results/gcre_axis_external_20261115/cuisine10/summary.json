@@ -1,0 +1,67 @@
+{
+  "axis": "cuisine10",
+  "groups": [
+    "Kerala",
+    "Tamil",
+    "Bengali",
+    "Andhra",
+    "Gujarati",
+    "Maharashtrian",
+    "Punjabi",
+    "Goan",
+    "Karnataka",
+    "Rajasthani"
+  ],
+  "seeds": [
+    12093021,
+    12093022,
+    12093023,
+    12093024,
+    12093025
+  ],
+  "recipes": 21108,
+  "C1_conditioned_minus_blind": {
+    "mean": 0.03258292267015285,
+    "min": 0.028515987233676255,
+    "max": 0.035016915526118866,
+    "positive": 5,
+    "intervals_above_zero": 5,
+    "intervals_below_zero": 0
+  },
+  "C2_conditioned_plus_frequency_minus_frequency_control": {
+    "mean": 0.023542626372678156,
+    "min": 0.02084383077118407,
+    "max": 0.025113184523825764,
+    "positive": 5,
+    "intervals_above_zero": 5,
+    "intervals_below_zero": 0
+  },
+  "frequency_control_minus_blind": {
+    "mean": 0.00904029629747469,
+    "min": 0.006918216888479174,
+    "max": 0.011134284921745423,
+    "positive": 5,
+    "intervals_above_zero": 5,
+    "intervals_below_zero": 0
+  },
+  "macro_means": {
+    "blind_pooled": 0.6237516313439629,
+    "frequency_control": 0.6327919276414375,
+    "conditioned_shrunk": 0.6563345540141158,
+    "conditioned_plus_frequency": 0.6563345540141158,
+    "group_local": 0.6615738230113799,
+    "group_popularity": 0.5906806191836627
+  },
+  "conditioning_gain_by_group_mean": {
+    "Kerala": 0.017541848966369726,
+    "Tamil": 0.024285387222137418,
+    "Bengali": 0.048454720243356966,
+    "Andhra": 0.023603673506463578,
+    "Gujarati": 0.04036348650287304,
+    "Maharashtrian": 0.022938173821771872,
+    "Punjabi": 0.03752790998648566,
+    "Goan": 0.05052965594221004,
+    "Karnataka": 0.024581447894703033,
+    "Rajasthani": 0.036002922615157106
+  }
+}

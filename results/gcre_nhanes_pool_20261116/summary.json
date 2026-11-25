@@ -1,0 +1,49 @@
+{
+  "K300_minus_K100": {
+    "mean": 6.467926823461312e-05,
+    "above": 0,
+    "below": 1,
+    "n": 10
+  },
+  "K500_minus_K100": {
+    "mean": -0.0003394249506527558,
+    "above": 0,
+    "below": 1,
+    "n": 10
+  },
+  "K100_reranker_minus_constant": {
+    "mean": 0.0004190049265162088,
+    "above": 0,
+    "below": 0,
+    "n": 10
+  },
+  "K300_reranker_minus_constant": {
+    "mean": 0.00048368420830229296,
+    "above": 0,
+    "below": 0,
+    "n": 10
+  },
+  "K500_reranker_minus_constant": {
+    "mean": 7.957994967000559e-05,
+    "above": 0,
+    "below": 0,
+    "n": 10
+  },
+  "levels": {
+    "100": {
+      "reranker": 0.20933182239532472,
+      "constant_score": 0.20891281813383103,
+      "candidate_recall": 0.4824792265892029
+    },
+    "300": {
+      "reranker": 0.20939650237560273,
+      "constant_score": 0.20891281813383103,
+      "candidate_recall": 0.6519642353057862
+    },
+    "500": {
+      "reranker": 0.20899240225553511,
+      "constant_score": 0.20891281813383103,
+      "candidate_recall": 0.7287616848945617
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "panel": "src2",
+  "gamma": 0.25,
+  "scores": {
+    "conditioned": 0.5759754026178587,
+    "frequency": 0.5742082548873371,
+    "blind": 0.5636272258526993
+  },
+  "original_conditioned_reranker": 0.5749190532903493,
+  "contrasts": {
+    "primary_conditioned_minus_frequency": {
+      "delta": 0.001767147730521728,
+      "ci99": [
+        -0.005344063898180058,
+        0.00824763971187122
+      ],
+      "draws": 2000,
+      "group_delta": {
+        "Kerala": -0.00628639218539376,
+        "Tamil": -0.008106175328991294,
+        "Bengali": 0.0008968644125856265,
+        "Andhra": 0.005236872814225815,
+        "Gujarati": 0.004633958547615904,
+        "Maharashtrian": -0.0014360840118477366,
+        "Punjabi": 0.011333794957613127,
+        "Goan": 0.0010432110170301538,
+        "Karnataka": -0.0024084223383188425,
+        "Rajasthani": 0.012763849420698284
+      },
+      "worst_group": -0.008106175328991294,
+      "positive_groups": 6
+    },
+    "frequency_minus_blind": {
+      "delta": 0.010581029034637745,
+      "ci99": [
+        0.004615498995050594,
+        0.016997789003842127
+      ],
+      "draws": 2000,
+      "group_delta": {
+        "Kerala": -0.0009201966689304193,
+        "Tamil": 0.020796846205913093,
+        "Bengali": 0.0026767293702276425,
+        "Andhra": 0.017261558142316273,
+        "Gujarati": 0.014103234281264074,
+        "Maharashtrian": 0.0104431086882514,
+        "Punjabi": 0.007790642162339124,
+        "Goan": 0.03189137491149897,
+        "Karnataka": 0.013423498910056097,
+        "Rajasthani": -0.01165650565655879
+      },
+      "worst_group": -0.01165650565655879,
+      "positive_groups": 8
+    },
+    "conditioned_minus_blind": {
+      "delta": 0.012348176765159476,
+      "ci99": [
+        0.004204682998733595,
+        0.020333078835614277
+      ],
+      "draws": 2000,
+      "group_delta": {
+        "Kerala": -0.007206588854324179,
+        "Tamil": 0.012690670876921795,
+        "Bengali": 0.0035735937828132685,
+        "Andhra": 0.022498430956542085,
+        "Gujarati": 0.01873719282887998,
+        "Maharashtrian": 0.009007024676403665,
+        "Punjabi": 0.019124437119952254,
+        "Goan": 0.032934585928529124,
+        "Karnataka": 0.011015076571737253,
+        "Rajasthani": 0.0011073437641394945
+      },
+      "worst_group": -0.007206588854324179,
+      "positive_groups": 9
+    },
+    "common_pool_conditioned_minus_original_conditioned_reranker": {
+      "delta": 0.001056349327509324,
+      "ci99": [
+        -0.003228635192672544,
+        0.005503903159414677
+      ],
+      "draws": 2000,
+      "group_delta": {
+        "Kerala": 0.007917689229739625,
+        "Tamil": 0.004341598998468825,
+        "Bengali": -0.017858732222954667,
+        "Andhra": 0.004298633235603265,
+        "Gujarati": 0.0032927656869881183,
+        "Maharashtrian": 0.0004655800933178184,
+        "Punjabi": -0.0019191838731275578,
+        "Goan": 0.019959165113111754,
+        "Karnataka": -0.0015398489219801657,
+        "Rajasthani": -0.008394174064073775
+      },
+      "worst_group": -0.017858732222954667,
+      "positive_groups": 6
+    }
+  },
+  "selected": {
+    "conditioned": {
+      "leaves": 15,
+      "iterations": 100,
+      "eta": 0.75,
+      "score": 0.706971581562182
+    },
+    "frequency": {
+      "leaves": 15,
+      "iterations": 200,
+      "eta": 0.75,
+      "score": 0.6977460412678738
+    },
+    "blind": {
+      "leaves": 15,
+      "iterations": 100,
+      "eta": 0.25,
+      "score": 0.6935070249726372
+    }
+  },
+  "candidate_recall100": {
+    "common": 0.9605115652084351,
+    "conditioned_original": 0.9501897692680359,
+    "frequency_original": 0.9630718231201172
+  },
+  "test_rows": 1075,
+  "test_arrays_sha256": "42606c2fdbcb05aa414e60fca8ee54452509c4c6992cf6608d2680056b596de1"
+}

@@ -1,0 +1,171 @@
+{
+  "protocol": "docs/GCRE_SURVEY_WEIGHTED_2026-11-16/PROTOCOL.md",
+  "users_by_cycle": {
+    "P": 1165,
+    "C": 989,
+    "F": 981,
+    "H": 959,
+    "D": 955,
+    "E": 942,
+    "G": 780,
+    "I": 663
+  },
+  "missing_or_zero_weight": 0,
+  "input_sha256": {
+    "data\\0304\\dietary\\DR1TOT_C.XPT": "0624f6b4d4a0c442cbe82e1ec7a2c829ef102939025b56625f07c4832e8b8ab6",
+    "data\\0304\\demographic\\DEMO_C.XPT": "2a2fdb88263337bfa06f0516bfb419631595f0a0ee88fb96069bed13d1857c6f",
+    "data\\0506\\dietary\\DR1TOT_D.XPT": "83a720fba7e4d6832058b1142fb4060e590d3b83607029117cfa078bcb1214fb",
+    "data\\0506\\demographic\\DEMO_D.XPT": "bf9cc79cce501b2fbe5aa8d5b403b618548d02d4aefeb528335cdd9f4c40a3af",
+    "data\\0708\\dietary\\DR1TOT_E.XPT": "c177e58fe5d06e8a5ecc83bbc45cf3e4b280d3efe20de173c6d32bb2a3fac0ac",
+    "data\\0708\\demographic\\DEMO_E.XPT": "02b8e97703d04bc99769c751881bece51ac9ba68cf18a2992a45d3bdfb856147",
+    "data\\0910\\dietary\\DR1TOT_F.XPT": "7ff258b1cb2020509d0d0ad3afb49797ca5196d085bac3e45cc6df149d93091c",
+    "data\\0910\\demographic\\DEMO_F.XPT": "78c4d4a6e5eafa9da3bbb24a90d140fef5d8c0cda932a7ff8ee609288d4fae07",
+    "data\\1112\\dietary\\DR1TOT_G.XPT": "d5589de4cd987eef86dd13b3b2bc3db9186ab80a87c96a3968421ddef9235c57",
+    "data\\1112\\demographic\\DEMO_G.XPT": "eaf0525d1952626885af3e935415a1f66ad62c18698080e7354789c125af252d",
+    "data\\1314\\dietary\\DR1TOT_H.XPT": "4fc45d48cf8a4bdcca615efa895e7e05414ca4d549bd75c8115e06abcc86cdc3",
+    "data\\1314\\demographic\\DEMO_H.XPT": "f8f0cbb3085a323d4cde22349b164878fea1e64dbc404e65b5815c7816b547d7",
+    "data\\1516\\dietary\\DR1TOT_I.XPT": "185b8f112cdf22175470fe8cc7d4d20800fe28e8ac37c50dc4bf197d40333b6e",
+    "data\\1516\\demographic\\DEMO_I.XPT": "c9297c6c37ae8f78f29be9568fa2a03cf3b112616a39afee04030fc775a66a0d",
+    "data\\1720\\dietary\\P_DR1TOT.XPT": "02cf0fcb15cdef9442594747a6699c43a65fd280f0f807e82ca0b888b0d97b5e",
+    "data\\1720\\demographic\\P_DEMO.XPT": "2e46c6c26bf77cd8989f64011ace12cbf42c0f3e03414eb59acc5328c8f87913",
+    ".local\\nhanes-release-repair-20260914\\benchmark_macro_release_repaired_v2.pt": "05e67d07cf875ecaeb7e9e4e81e22c1e602213b21278451adcfdff4a2ca72368"
+  },
+  "source_sha256": {
+    "setup/survey_weighted_nhanes.py": "0fd4aa5077a17322d01afcf4c6bd08f196f346b9e798849ca8d8ab664a07b97e",
+    "docs/GCRE_SURVEY_WEIGHTED_2026-11-16/PROTOCOL.md": "ce0ac91594ebf96ca0646701cfc96cdfb78b83ff449dfa86ebe550968486a938"
+  },
+  "contrasts": {
+    "conditioned_minus_blind": {
+      "weighted_macro": {
+        "mean": 0.004125395793402156,
+        "min": 0.0016926304588218747,
+        "max": 0.006873188847241557,
+        "intervals_above_zero": 6,
+        "intervals_below_zero": 0
+      },
+      "weighted_population": {
+        "mean": 0.0034675778977571216,
+        "min": 0.0018238557793970108,
+        "max": 0.004932171263341486,
+        "intervals_above_zero": 8,
+        "intervals_below_zero": 0
+      },
+      "unweighted_macro": {
+        "mean": 0.0044898525811731815,
+        "min": 0.0025325461756438017,
+        "max": 0.006681715603917837
+      }
+    },
+    "conditioned_minus_frequency": {
+      "weighted_macro": {
+        "mean": 0.0029528599394823686,
+        "min": 0.000190539405376832,
+        "max": 0.004919803348182446,
+        "intervals_above_zero": 5,
+        "intervals_below_zero": 0
+      },
+      "weighted_population": {
+        "mean": 0.002510361069742413,
+        "min": 0.0010613781513810767,
+        "max": 0.0032464612373866416,
+        "intervals_above_zero": 9,
+        "intervals_below_zero": 0
+      },
+      "unweighted_macro": {
+        "mean": 0.002986629772931337,
+        "min": 0.0019389295484870672,
+        "max": 0.004625757224857807
+      }
+    },
+    "frequency_minus_blind": {
+      "weighted_macro": {
+        "mean": 0.0011725358503378836,
+        "min": -0.0007142741572166492,
+        "max": 0.0025804067877752013,
+        "intervals_above_zero": 1,
+        "intervals_below_zero": 0
+      },
+      "weighted_population": {
+        "mean": 0.0009572168241379645,
+        "min": -0.0008954855359255377,
+        "max": 0.002320301764637257,
+        "intervals_above_zero": 2,
+        "intervals_below_zero": 0
+      },
+      "unweighted_macro": {
+        "mean": 0.001503222936298698,
+        "min": -0.00033495869138278067,
+        "max": 0.0036615729331970215
+      }
+    },
+    "conditioned_reranker_minus_constant": {
+      "weighted_macro": {
+        "mean": 0.0002959692300485286,
+        "min": -0.0005175772298326766,
+        "max": 0.0013660631212251007,
+        "intervals_above_zero": 0,
+        "intervals_below_zero": 0
+      },
+      "weighted_population": {
+        "mean": 0.00038142210232855104,
+        "min": -0.0017819627942013943,
+        "max": 0.0014732495204268293,
+        "intervals_above_zero": 0,
+        "intervals_below_zero": 1
+      },
+      "unweighted_macro": {
+        "mean": 0.0004190049265162088,
+        "min": -0.00016520060307811946,
+        "max": 0.001554241986013949
+      }
+    },
+    "blind_reranker_minus_constant": {
+      "weighted_macro": {
+        "mean": -0.0016571005918308165,
+        "min": -0.0028984018741720296,
+        "max": 0.0001789078586796605,
+        "intervals_above_zero": 0,
+        "intervals_below_zero": 1
+      },
+      "weighted_population": {
+        "mean": -0.0015535244373528947,
+        "min": -0.003052293732107422,
+        "max": -6.189101386138606e-05,
+        "intervals_above_zero": 0,
+        "intervals_below_zero": 4
+      },
+      "unweighted_macro": {
+        "mean": -0.0014537075097905473,
+        "min": -0.002891786629334092,
+        "max": 0.00013630648027174175
+      }
+    }
+  },
+  "scores_mean": {
+    "conditioned": {
+      "weighted_macro": 0.20899846411528067,
+      "weighted_population": 0.20458899148704718,
+      "unweighted_macro": 0.20933182239532472
+    },
+    "conditioned_constant": {
+      "weighted_macro": 0.20870249488258746,
+      "weighted_population": 0.20420756938407153,
+      "unweighted_macro": 0.20891281813383103
+    },
+    "blind": {
+      "weighted_macro": 0.20487306832746532,
+      "weighted_population": 0.20112141359579097,
+      "unweighted_macro": 0.20484197288751602
+    },
+    "blind_constant": {
+      "weighted_macro": 0.2065301689171985,
+      "weighted_population": 0.20267493802859488,
+      "unweighted_macro": 0.20629568248987198
+    },
+    "frequency": {
+      "weighted_macro": 0.2060456041789938,
+      "weighted_population": 0.20207863041890595,
+      "unweighted_macro": 0.20634519457817077
+    }
+  }
+}

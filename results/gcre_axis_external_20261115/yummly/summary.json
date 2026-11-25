@@ -1,0 +1,111 @@
+{
+  "axis": "yummly",
+  "groups": [
+    "brazilian",
+    "british",
+    "cajun_creole",
+    "chinese",
+    "filipino",
+    "french",
+    "greek",
+    "indian",
+    "irish",
+    "italian",
+    "jamaican",
+    "japanese",
+    "korean",
+    "mexican",
+    "moroccan",
+    "russian",
+    "southern_us",
+    "spanish",
+    "thai",
+    "vietnamese"
+  ],
+  "seeds": [
+    12093031,
+    12093032,
+    12093033,
+    12093034,
+    12093035
+  ],
+  "recipes": 39010,
+  "C1_conditioned_minus_blind": {
+    "mean": 0.0419064788508028,
+    "min": 0.04067317215712306,
+    "max": 0.043319777289877695,
+    "positive": 5,
+    "intervals_above_zero": 5,
+    "intervals_below_zero": 0
+  },
+  "C2_conditioned_plus_frequency_minus_frequency_control": {
+    "mean": 0.024457575978076556,
+    "min": 0.023072698171766624,
+    "max": 0.026643080127970665,
+    "positive": 5,
+    "intervals_above_zero": 5,
+    "intervals_below_zero": 0
+  },
+  "frequency_control_minus_blind": {
+    "mean": 0.01744890287272624,
+    "min": 0.016676697161907034,
+    "max": 0.01826179822541055,
+    "positive": 5,
+    "intervals_above_zero": 5,
+    "intervals_below_zero": 0
+  },
+  "macro_means": {
+    "blind_pooled": 0.3636030266377005,
+    "frequency_control": 0.38105192951042677,
+    "conditioned_shrunk": 0.4055095054885033,
+    "conditioned_plus_frequency": 0.4055095054885033,
+    "group_local": 0.3893192966050661,
+    "group_popularity": 0.30975712816287243
+  },
+  "conditioning_gain_by_group_mean": {
+    "brazilian": 0.08179354398585317,
+    "british": 0.03572725653030126,
+    "cajun_creole": 0.03828450636502903,
+    "chinese": 0.0329080542734983,
+    "filipino": 0.0581905567126366,
+    "french": 0.023660255988178665,
+    "greek": 0.041918509703311686,
+    "indian": 0.040349909912435214,
+    "irish": 0.04772753944728175,
+    "italian": 0.015004033776690923,
+    "jamaican": 0.058816729417942935,
+    "japanese": 0.036377220373144,
+    "korean": 0.060940223857344766,
+    "mexican": 0.02386696680700897,
+    "moroccan": 0.045697496766092506,
+    "russian": 0.04366236050134678,
+    "southern_us": 0.030906005878453702,
+    "spanish": 0.028522690533789353,
+    "thai": 0.039353543765639494,
+    "vietnamese": 0.05442217242007674
+  },
+  "confirmatory": {
+    "C1_conditioned_minus_blind": {
+      "delta": 0.04067317215712306,
+      "ci99": [
+        0.03566699334267859,
+        0.045813532288717096
+      ],
+      "draws": 10000,
+      "p_two_sided": 0.0,
+      "holm_p": 0,
+      "holm_reject_at_0.01": true
+    },
+    "C2_conditioned_plus_frequency_minus_frequency_control": {
+      "delta": 0.023281104590998643,
+      "ci99": [
+        0.018458013349721674,
+        0.02817623620949003
+      ],
+      "draws": 10000,
+      "p_two_sided": 0.0,
+      "holm_p": 0,
+      "holm_reject_at_0.01": true
+    }
+  }
+}

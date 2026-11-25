@@ -1,0 +1,24 @@
+{
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "mean_delta_macro": 0.0037874824570349993,
+  "min": -0.00011001709308522115,
+  "max": 0.005431985213288128,
+  "positive": 4,
+  "intervals_above_zero": 4,
+  "macro_means": {
+    "target": 0.6708307224107284,
+    "zero": 0.6670432399536933,
+    "pooled": 0.6250144951061893
+  },
+  "reference_means": {
+    "local": 0.6669321546996946,
+    "shrunk": 0.6698936974759183
+  },
+  "scope": "linear stage only; exploratory; overlapping previously inspected partitions"
+}

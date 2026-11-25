@@ -1,0 +1,191 @@
+{
+  "A": {
+    "A1_cuisine_minus_blind": {
+      "mean": 0.03258292267015285,
+      "min": 0.028515987233676255,
+      "max": 0.035016915526118866,
+      "positive": 5,
+      "intervals_above_zero": 5,
+      "intervals_below_zero": 0
+    },
+    "A2_publisher_minus_blind": {
+      "mean": 0.02779910896358252,
+      "min": 0.022058787597113223,
+      "max": 0.030667798282518838,
+      "positive": 5,
+      "intervals_above_zero": 5,
+      "intervals_below_zero": 0
+    },
+    "A3_cell_minus_publisher": {
+      "mean": 0.01124447279063331,
+      "min": 0.009780728525557579,
+      "max": 0.012939178029562856,
+      "positive": 5,
+      "intervals_above_zero": 5,
+      "intervals_below_zero": 0
+    },
+    "A4_cell_minus_cuisine": {
+      "mean": 0.006460659084062984,
+      "min": 0.005431611281957542,
+      "max": 0.0090957357085528,
+      "positive": 5,
+      "intervals_above_zero": 5,
+      "intervals_below_zero": 0
+    }
+  },
+  "A_macro_means": {
+    "blind": 0.6237516313439629,
+    "cuisine": 0.6563345540141158,
+    "publisher": 0.6515507403075456,
+    "cell": 0.6627952130981788
+  },
+  "A_groups": {
+    "cuisine": 10,
+    "publisher": 36,
+    "cell": 51
+  },
+  "A_fallback_groups": [
+    {
+      "cuisine": 0,
+      "publisher": 1,
+      "cell": 1
+    },
+    {
+      "cuisine": 0,
+      "publisher": 1,
+      "cell": 0
+    },
+    {
+      "cuisine": 0,
+      "publisher": 0,
+      "cell": 0
+    },
+    {
+      "cuisine": 0,
+      "publisher": 1,
+      "cell": 0
+    },
+    {
+      "cuisine": 0,
+      "publisher": 0,
+      "cell": 1
+    }
+  ],
+  "A3_by_cuisine_mean": {
+    "Kerala": 0.004579471836692946,
+    "Tamil": 0.004376029615998726,
+    "Bengali": 0.01641917561291143,
+    "Andhra": 0.009162512665388083,
+    "Gujarati": 0.015287229670221083,
+    "Maharashtrian": 0.01407190422202097,
+    "Punjabi": 0.012654871421748065,
+    "Goan": 0.01587309634961174,
+    "Karnataka": 0.008539724705995233,
+    "Rajasthani": 0.011480711805744837
+  },
+  "B": {
+    "pachakam": {
+      "eligible_sets": [
+        [
+          "Kerala",
+          "Tamil",
+          "Andhra"
+        ],
+        [
+          "Kerala",
+          "Tamil",
+          "Andhra",
+          "Goan"
+        ],
+        [
+          "Kerala",
+          "Tamil",
+          "Andhra",
+          "Karnataka"
+        ]
+      ],
+      "mean": 0.008477169365458241,
+      "min": 0.0029829807703263753,
+      "max": 0.011761017027554811,
+      "positive": 5,
+      "intervals_above_zero": 3,
+      "intervals_below_zero": 0,
+      "by_cuisine_mean": {
+        "Andhra": 0.013352992873375127,
+        "Goan": 0.009224205789224749,
+        "Karnataka": -0.0014924546015469883,
+        "Kerala": 0.00127975272754953,
+        "Tamil": 0.014227500310146083
+      }
+    },
+    "TarlaDalal_Dataset": {
+      "eligible_sets": [
+        [
+          "Gujarati",
+          "Maharashtrian",
+          "Punjabi",
+          "Rajasthani"
+        ],
+        [
+          "Maharashtrian",
+          "Punjabi",
+          "Rajasthani"
+        ]
+      ],
+      "mean": 0.013652581269975267,
+      "min": 0.007484911512384876,
+      "max": 0.017794706598694022,
+      "positive": 5,
+      "intervals_above_zero": 2,
+      "intervals_below_zero": 0,
+      "by_cuisine_mean": {
+        "Gujarati": 0.018323559633914577,
+        "Maharashtrian": 0.02253966450477997,
+        "Punjabi": 0.004194603715169459,
+        "Rajasthani": 0.011949975358626325
+      }
+    },
+    "archanaskitchen": {
+      "eligible_sets": [
+        [
+          "Kerala",
+          "Tamil",
+          "Bengali",
+          "Andhra",
+          "Maharashtrian",
+          "Goan",
+          "Karnataka",
+          "Rajasthani"
+        ],
+        [
+          "Kerala",
+          "Tamil",
+          "Bengali",
+          "Andhra",
+          "Maharashtrian",
+          "Punjabi",
+          "Goan",
+          "Karnataka",
+          "Rajasthani"
+        ]
+      ],
+      "mean": 0.019652302844128437,
+      "min": 0.009137111755791471,
+      "max": 0.03646255190610304,
+      "positive": 5,
+      "intervals_above_zero": 3,
+      "intervals_below_zero": 0,
+      "by_cuisine_mean": {
+        "Andhra": 0.011000024362285022,
+        "Bengali": 0.04850182102421463,
+        "Goan": 0.032846599460570794,
+        "Karnataka": 0.0030025769463473996,
+        "Kerala": 0.0302106977071622,
+        "Maharashtrian": 0.009155685978865314,
+        "Punjabi": 0.032494636599241664,
+        "Rajasthani": 0.00913851332140588,
+        "Tamil": 0.007229457466546433
+      }
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "status": "complete",
+  "arm": "conditioned",
+  "seed": 12093021,
+  "source_hashes": {
+    "setup/gcre_partition_experiment.py": "7196458bff374afb1944c8ef65bd8b6d2e0cc4c418eb7309e680726dcd0a85e3",
+    "setup/gcre_partition_data.py": "0e46455620b55c44dba8c64bfbd0c8cdc61ea9fa7af9625c0ba7c010548f8edd",
+    "setup/gcre_source_experiment.py": "ac10bb9a4f2cc4d5107d0378c7b759f0984ca4eabe199598c0731c72b9317a85",
+    "code/gcre_source_control.py": "449fae52242583d12de05ebdf7aacb4513ea9e513fd738714505be9797c31fa8",
+    "code/gcre_refresh_families.py": "e01c8688fb338697b5619c9b026f2c7307b2bd06112ceb7c9e949a39dbb97f2e",
+    "setup/learned_fusion_experiment.py": "6500402459fede1883586896defc348e694118c1fafcb68bb550c410d2e766f5",
+    "setup/masked_ranking_screen.py": "b9375f5275e40d3567315ab27c88355df60b3eee899dbf9097a5a618b9ed8fcd",
+    "setup/indic_completion.py": "3234a60bc9d0427a9fe3aceabe6b07ad8846028e8b13f6370c003d05ebd04d64",
+    "code/linear_bases.py": "6ce4a37db610ff4260420e45edef4272f8d0786f60e88140301f3238ec7e0f11",
+    "code/masked_set_ranker.py": "5a738532f7b122de14dcf0726e77725a2eb6c37e5750d78269282227610a98d4",
+    "code/learned_recipe_fusion.py": "072ccd1ac4ebd1b84bd23ecf7c99f5c32fbc105e65c53f8287fd776fc485a32e",
+    "docs/GCRE_PARTITIONS_2026-11-15/PROTOCOL.md": "e6cb2e955131127e8a5f75a1d4ce038c68360bbafff39d1b2653df8473b99b56",
+    "setup/gcre_partition_experiment_a1.py": "1df3170329d7cd7e092e4ef10bbd3360bd251f973443739dcf21d97e65d4e170",
+    "docs/GCRE_PARTITIONS_2026-11-15/PROTOCOL_AMENDMENT_1.md": "d7fa06fd4e1b9cece0fd875b0e8b426d016a6217b8e2c07b3240f8399344bf38"
+  },
+  "environment": {
+    "executable": "python.exe",
+    "python": "3.10.20 | packaged by Anaconda, Inc. | (main, Jun 11 2026, 15:13:20) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.29708-SP0",
+    "numpy": "1.26.4",
+    "torch": "2.11.0+cu128",
+    "sklearn": "1.7.2",
+    "pyarrow": "25.0.1",
+    "gpu": "NVIDIA GeForce RTX 5080",
+    "threads": 4
+  },
+  "amendment": 1,
+  "inner_validation_floor": 15,
+  "inner_support": [
+    {
+      "fold": 0,
+      "counts": {
+        "fit": [
+          2668,
+          1078,
+          711,
+          577,
+          610,
+          547,
+          509,
+          291,
+          370,
+          217
+        ],
+        "validation": [
+          287,
+          122,
+          96,
+          81,
+          73,
+          60,
+          46,
+          32,
+          49,
+          31
+        ],
+        "held": [
+          1434,
+          644,
+          432,
+          328,
+          327,
+          325,
+          310,
+          160,
+          204,
+          132
+        ]
+      }
+    },
+    {
+      "fold": 1,
+      "counts": {
+        "fit": [
+          2605,
+          1135,
+          741,
+          566,
+          596,
+          572,
+          532,
+          290,
+          376,
+          247
+        ],
+        "validation": [
+          330,
+          125,
+          90,
+          66,
+          75,
+          60,
+          62,
+          30,
+          50,
+          22
+        ],
+        "held": [
+          1454,
+          584,
+          408,
+          354,
+          339,
+          300,
+          271,
+          163,
+          197,
+          111
+        ]
+      }
+    },
+    {
+      "fold": 2,
+      "counts": {
+        "fit": [
+          2616,
+          1115,
+          736,
+          613,
+          607,
+          565,
+          526,
+          293,
+          361,
+          226
+        ],
+        "validation": [
+          272,
+          113,
+          104,
+          69,
+          59,
+          60,
+          55,
+          30,
+          40,
+          17
+        ],
+        "held": [
+          1501,
+          616,
+          399,
+          304,
+          344,
+          307,
+          284,
+          160,
+          222,
+          137
+        ]
+      }
+    }
+  ],
+  "input_hashes": {
+    ".local\\gcre-data-20261028-r2\\data\\corpus\\recipes_structured.parquet": "ccc5f9fb1062345083718cc24b93edf8c3e05ea3da7127d757782aff39d96f6a",
+    ".local\\gcre-data-20261028-r2\\data\\kg\\kg_edges.parquet": "8f5076e9d00fc6f5ba3566a88c122c5c55d335d933ddc31dfa94e516ab9b00e5",
+    "output\\gcre_refresh_20261028\\duplicate_union_gcre\\duplicate_crosswalk_v1.parquet": "b1e3abb7e33baf08d162566188f6bbb2cf8e4a8416c55282513a62e372c94f7a"
+  },
+  "seconds": 438.06835980000324
+}

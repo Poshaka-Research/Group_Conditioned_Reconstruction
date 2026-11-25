@@ -1,0 +1,231 @@
+{
+  "seed": 12093041,
+  "confirmatory": true,
+  "groups": 14,
+  "vocabulary": 2605,
+  "split_sizes": [
+    18197,
+    5960,
+    6073
+  ],
+  "counts_per_part": [
+    [
+      939,
+      1125,
+      751,
+      1105,
+      760,
+      1314,
+      1568,
+      314,
+      4211,
+      451,
+      3882,
+      532,
+      554,
+      691
+    ],
+    [
+      295,
+      376,
+      233,
+      414,
+      252,
+      421,
+      506,
+      111,
+      1435,
+      136,
+      1253,
+      156,
+      155,
+      217
+    ],
+    [
+      304,
+      379,
+      251,
+      397,
+      229,
+      448,
+      538,
+      98,
+      1415,
+      161,
+      1265,
+      169,
+      190,
+      229
+    ]
+  ],
+  "pooled_lambda": 50,
+  "gamma_frequency": 0.25,
+  "gamma_conditioned": 0,
+  "selections": {
+    "caribbean": {
+      "mu": 100,
+      "n_train": 939,
+      "n_test": 304
+    },
+    "chinese": {
+      "mu": 100,
+      "n_train": 1125,
+      "n_test": 379
+    },
+    "english": {
+      "mu": 100,
+      "n_train": 751,
+      "n_test": 251
+    },
+    "french": {
+      "mu": 100,
+      "n_train": 1105,
+      "n_test": 397
+    },
+    "german": {
+      "mu": 100,
+      "n_train": 760,
+      "n_test": 229
+    },
+    "greek": {
+      "mu": 100,
+      "n_train": 1314,
+      "n_test": 448
+    },
+    "indian": {
+      "mu": 100,
+      "n_train": 1568,
+      "n_test": 538
+    },
+    "irish": {
+      "mu": 10,
+      "n_train": 314,
+      "n_test": 98
+    },
+    "italian": {
+      "mu": 100,
+      "n_train": 4211,
+      "n_test": 1415
+    },
+    "japanese": {
+      "mu": 100,
+      "n_train": 451,
+      "n_test": 161
+    },
+    "mexican": {
+      "mu": 100,
+      "n_train": 3882,
+      "n_test": 1265
+    },
+    "moroccan": {
+      "mu": 100,
+      "n_train": 532,
+      "n_test": 169
+    },
+    "spanish": {
+      "mu": 100,
+      "n_train": 554,
+      "n_test": 190
+    },
+    "thai": {
+      "mu": 100,
+      "n_train": 691,
+      "n_test": 229
+    }
+  },
+  "macro": {
+    "blind_pooled": 0.3383562501420056,
+    "frequency_control": 0.3532438494807338,
+    "conditioned_shrunk": 0.3642578324419344,
+    "conditioned_plus_frequency": 0.3642578324419344,
+    "group_local": 0.34799774549382534,
+    "group_popularity": 0.286937982094735,
+    "set_blind": 0.3541062834246613,
+    "set_id": 0.3743063471543876
+  },
+  "contrasts": {
+    "C1_conditioned_minus_blind": {
+      "delta": 0.025901582299928803,
+      "ci99": [
+        0.020918521484320225,
+        0.030684171343208062
+      ],
+      "draws": 10000,
+      "p_two_sided": 0.0,
+      "holm_p": 0,
+      "holm_reject_at_0.01": true,
+      "holm_p_3": 0
+    },
+    "C2_conditioned_plus_frequency_minus_frequency_control": {
+      "delta": 0.011013982961200625,
+      "ci99": [
+        0.0061699040963495225,
+        0.015764296020069787
+      ],
+      "draws": 10000,
+      "p_two_sided": 0.0,
+      "holm_p": 0,
+      "holm_reject_at_0.01": true,
+      "holm_p_3": 0
+    },
+    "frequency_control_minus_blind": {
+      "delta": 0.014887599338728174,
+      "ci99": [
+        0.011231970843281135,
+        0.018409797792445216
+      ],
+      "draws": 2000
+    },
+    "C3_set_id_minus_set_blind": {
+      "delta": 0.020200063729726454,
+      "ci99": [
+        0.01477972569635336,
+        0.025851145178129656
+      ],
+      "draws": 10000,
+      "p_two_sided": 0.0,
+      "holm_p_3": 0,
+      "holm_reject_at_0.01": true
+    },
+    "set_id_minus_linear_conditioned": {
+      "delta": 0.010048514712453329,
+      "ci99": [
+        0.003970682143622752,
+        0.01598134737849225
+      ],
+      "draws": 2000
+    }
+  },
+  "conditioning_gain_by_group": {
+    "caribbean": 0.01412731649654393,
+    "chinese": 0.04140681684852704,
+    "english": 0.007692634978536708,
+    "french": 0.009826501663744578,
+    "german": 0.036679378024089625,
+    "greek": 0.033822724401685766,
+    "indian": 0.03533868506555186,
+    "irish": 0.025875997724171235,
+    "italian": 0.012333414112705537,
+    "japanese": 0.039927184194907456,
+    "mexican": 0.02034400794350764,
+    "moroccan": 0.03232804662730195,
+    "spanish": 0.022170491741483087,
+    "thai": 0.030748952376246794
+  },
+  "set_gain_by_group": {
+    "caribbean": 0.016977047031723664,
+    "chinese": 0.011657879193787166,
+    "english": 0.016654425642906312,
+    "french": 0.0035823465057269765,
+    "german": 0.017686617031316916,
+    "greek": 0.0345017851439548,
+    "indian": 0.013783370748616642,
+    "irish": 0.018671972977887506,
+    "italian": 0.010956828388545583,
+    "japanese": 0.04622954925825299,
+    "mexican": 0.01437850018941691,
+    "moroccan": 0.01795096971005566,
+    "spanish": 0.025397032405807783,
+    "thai": 0.034372567988171406
+  }
+}
